@@ -1,6 +1,6 @@
 {
    "root": true,
-   "extend": "next",
+   "extend": "eslint:recommended",
    "rules": {
      "no-unused-vars": [
 	"error",
