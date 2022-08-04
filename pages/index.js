@@ -14,7 +14,7 @@ const Page = () => {
 	   <Layout> 
       	<Container>
       	<Box borderRadius = "lg" bg = {useColorModeValue('whiteAlpha.500', 'whiteAlpha.200')} p = {3}mb = {6} align = "center">
-	   		Ciao, I&apos;m your CS mate from Vietnam 😊
+	   		Ciao, I&apos;m darkksilver, your CS mate from Vietnam 😊
 		</Box> 
 
 		<Box display = {{md: 'flex'}}>
@@ -102,18 +102,18 @@ const Page = () => {
 
 			<BioSection>
 				<BioYear>2022</BioYear>
-				researcher,{' '}
+				Researcher,{' '}
 				<Link href = "https://www.facebook.com/fptunilab">
-					Researcher, FPT SAP Laboratory (Computer Vision).
+					FPT SAP Laboratory (Computer Vision).
 					
 				</Link>
 			</BioSection>
 
 			<BioSection>
 				<BioYear>2022</BioYear>
-				administrator,{' '}
+				Administrator, Organization Supervisor and Advisor{' '}
 				<Link href = "https://www.facebook.com/code.mely">
-					Aministrator, Organization Supervisor and Advisor, Code mely.
+					Code mely.
 					
 				</Link>
 			</BioSection>
@@ -122,14 +122,15 @@ const Page = () => {
 				<BioYear>2022</BioYear>
 				Volunteer,{' '}
 				<Link href = "https://bedaoteam.github.io/?fbclid=IwAR3_jWcy1xcbmJBhcVjYYEYnMOAjbbSVxYU1Es0d-Qpbq2WM6W9qMwnrL80">
-					Vonlunteer, Bedao contest.
+					Bedao contest.
 					
 				</Link>
 			</BioSection>
 
 			<BioSection>
 				<BioYear>2022</BioYear>
-				Moderator, Viet Nam Olympiad in Informatics Community.
+				Moderator, {' '}
+				Viet Nam Olympiad in Informatics Community.
 				
 			</BioSection>
 		</Section>
@@ -161,11 +162,11 @@ const Page = () => {
 
 				</ListItem>
 				<ListItem>
-					- version control using git
+					- Version control using git
 					
 				</ListItem>
 				<ListItem>
-					- bash commands control
+					- Bash commands
 					
 				</ListItem>
 			</List>
@@ -176,11 +177,11 @@ const Page = () => {
 				My hobbies
 			</Heading>
 			<Paragraph>
-				Plastic modeling, Solving logic quizzes, Photographing, {' '}
+				Plastic modeling, Logic quizzes solving, Photographing, {' '}
 				<Link href = "https://www.codewars.com/users/lehoangan2906">
 					Coding
 				</Link>
-				, Reading, riding bike, music appreciating
+				, Reading, Bike riding, Music appreciating
 			</Paragraph>
 		</Section>
 		<Section delay = {0.3}>
