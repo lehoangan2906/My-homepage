@@ -31,7 +31,7 @@ const Page = () => {
 				maxWidth = "100px" 
 				display = "inline-block" 
 				borderRadius = "full" 
-				src = "/images/lehoangan.jpg" 
+				src = "/images/9665E4B8-7D04-4EBA-902F-09F36AAA0072_1_105_c.jpeg" 
 				alt = "profile image"
 				/>
 			</Box>
