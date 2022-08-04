@@ -148,7 +148,7 @@ const Page = () => {
 				<ListItem>
 					- Data Structures & Algorithms
 
-				<'ListItem>
+				</ListItem>
 				<ListItem>
 					- version control using git
 					
