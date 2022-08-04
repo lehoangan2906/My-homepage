@@ -60,31 +60,37 @@ const Page = () => {
 				Say hi to the life, Thanh Hoa (province), Vietnam.
 				
 			</BioSection>
+
 			<BioSection>
 				<BioYear>2017</BioYear>
 				Student, LeLoi highschool.
 				
 			</BioSection>
+
 			<BioSection>
 				<BioYear>2019</BioYear>
 				Aministrator, Toanmath.com
 
 			</BioSection>
+
 			<BioSection>
 				<BioYear>2020</BioYear>
 				Graduate, LeLoi highschool.
 				
 			</BioSection>
+
 			<BioSection>
 				<BioYear>2020</BioYear>
 				Student, Bachelor of Computer Science, concentrate on Artificial Intelligence - FPT university (class of 2024).
 				
 			</BioSection>
+
 			<BioSection>
 				<BioYear>2022</BioYear>
 				Contestant, ACM-ICPC Vietnam National Contest 2021.
 
 			</BioSection>
+
 			<BioSection>
 				<BioYear>2022</BioYear>
 				Volunteer,{' '}
@@ -93,6 +99,7 @@ const Page = () => {
 					
 				</Link>
 			</BioSection>
+
 			<BioSection>
 				<BioYear>2022</BioYear>
 				researcher,{' '}
@@ -101,6 +108,7 @@ const Page = () => {
 					
 				</Link>
 			</BioSection>
+
 			<BioSection>
 				<BioYear>2022</BioYear>
 				administrator,{' '}
@@ -109,6 +117,7 @@ const Page = () => {
 					
 				</Link>
 			</BioSection>
+
 			<BioSection>
 				<BioYear>2022</BioYear>
 				Volunteer,{' '}
@@ -117,6 +126,7 @@ const Page = () => {
 					
 				</Link>
 			</BioSection>
+
 			<BioSection>
 				<BioYear>2022</BioYear>
 				Moderator, Viet Nam Olympiad in Informatics Community.
@@ -127,6 +137,7 @@ const Page = () => {
 		<Section delay = {0.3}>
 			<Heading as= "h3" variant = "section-title">
 				Fields of interest:
+
 			</Heading>
 			<List>
 				<ListItem>
@@ -154,7 +165,7 @@ const Page = () => {
 					
 				</ListItem>
 				<ListItem>
-					bash commands control
+					- bash commands control
 					
 				</ListItem>
 			</List>
