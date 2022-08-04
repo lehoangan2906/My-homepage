@@ -49,7 +49,7 @@ const Page = () => {
 					Over the years, I've gain some experience in C++, Python, Java, Data structures & Algorithms, bash, git and, most importantly, Deep Learning. 
 				</ListItem>
 				<ListItem>
-					At this juncture, Quantum Machine Learning is really fascinating to me and I'm trying my best to extend my knowledge about this field.</Paragraph>
+					At this juncture, Quantum Machine Learning is really fascinating to me and I'm trying my best to extend my knowledge about this field.
 				</ListItem>
 			</List>
 			<Box align = "center" my = {4}>
