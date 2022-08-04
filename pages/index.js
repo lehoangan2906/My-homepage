@@ -117,9 +117,29 @@ const Page = () => {
 			<Heading as= "h3" variant = "section-title">
 				Fields of interest:
 			</Heading>
-			<Paragraph>
-				Artificial Neural Network, Recurrent Neural Network, Quantum Machine Learning, Embedded System integrated with AI, Data Structures & Algorithms, version control using git, bash commands control.
-			</Paragraph>
+			<List>
+				<ListItem>
+					- Artificial Neural Network
+				</ListItem>
+				<ListItem>
+					- Recurrent Neural Network
+				</ListItem>
+				<ListItem>
+					- Quantum Machine Learning
+				</ListItem>
+				<ListItem>
+					- Embedded System integrated with AI
+				<'ListItem>
+				<ListItem>
+					- Data Structures & Algorithms
+				<'ListItem>
+				<ListItem>
+					- version control using git
+				</ListItem>
+				<ListItem>
+					bash commands control
+				</ListItem>
+			</List>
 		</Section>
 
 		<Section delay = {0.3}>
