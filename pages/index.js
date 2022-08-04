@@ -41,17 +41,9 @@ const Page = () => {
 			<Heading as = "h3" variant = "section-title">
 				My brief introduction 
 			</Heading>
-			<List>
-				<ListItem>
-						I'm a junior taking a bachelor's degree in Artificial Intelligence at FPT University as well as a competitive programmer, who is really intrigued by analyzing algorithms and data structures problems. 
-				</ListItem>
-				<ListItem>
-						Over the years, I've gain some experience in C++, Python, Java, Data structures & Algorithms, bash, git and, most importantly, Deep Learning. 
-				</ListItem>
-				<ListItem>
-						At this juncture, Quantum Machine Learning is really fascinating to me and I'm trying my best to extend my knowledge about this field.
-				</ListItem>
-			</List>
+			<Paragraph>
+				I'm a junior taking a bachelor's degree in Artificial Intelligence at FPT University as well as a competitive programmer, who is really intrigued by analyzing algorithms and data structures problems. Over the years, I've gain some experience in C++, Python, Java, Data structures & Algorithms, bash, git and, most importantly, Deep Learning. At this juncture, Quantum Machine Learning is really fascinating to me and I'm trying my best to extend my knowledge about this field.
+			</Paragraph>
 			<Box align = "center" my = {4}>
 				<NextLink href = "/works">
 					<Button rightIcon = {<ChevronRightIcon />} colorScheme = "teal">
