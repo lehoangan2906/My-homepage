@@ -179,11 +179,7 @@ const Page = () => {
 				My hobbies
 			</Heading>
 			<Paragraph>
-				Plastic modeling, Logic quizzes solving, Photographing, {' '}
-				<Link href = "https://www.codewars.com/users/lehoangan2906">
-					Coding
-				</Link>
-				, Reading, Bike riding, Music appreciating
+				Plastic modeling, Logic quizzes solving, Photographing, Coding, Reading, Bike riding, Music appreciating
 			</Paragraph>
 		</Section>
 		<Section delay = {0.3}>
