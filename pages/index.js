@@ -57,59 +57,70 @@ const Page = () => {
 			</Heading>
 			<BioSection>
 				<BioYear>2002</BioYear>
-				Borned, Thanh Hoa (province), Vietnam.
+				Say hi to the life, Thanh Hoa (province), Vietnam.
+				
 			</BioSection>
 			<BioSection>
 				<BioYear>2017</BioYear>
-				Student, LeLoi highschool
+				Student, LeLoi highschool.
+				
 			</BioSection>
 			<BioSection>
 				<BioYear>2019</BioYear>
 				Aministrator, Toanmath.com
+
 			</BioSection>
 			<BioSection>
 				<BioYear>2020</BioYear>
-				Graduate, LeLoi highschool
+				Graduate, LeLoi highschool.
+				
 			</BioSection>
 			<BioSection>
 				<BioYear>2020</BioYear>
-				Student, Bachelor of Computer Science, concentrate on Artificial Intelligence - FPT university (class of 2024)
+				Student, Bachelor of Computer Science, concentrate on Artificial Intelligence - FPT university (class of 2024).
+				
 			</BioSection>
 			<BioSection>
 				<BioYear>2022</BioYear>
-				Contestant, ACM-ICPC Vietnam National Contest 2021
+				Contestant, ACM-ICPC Vietnam National Contest 2021.
+
 			</BioSection>
 			<BioSection>
 				<BioYear>2022</BioYear>
 				Volunteer,{' '}
 				<Link href = "https://vnoi.info/">
-					VNOI
+					Viet Nam Olympiad in Informatics Community.
+					
 				</Link>
 			</BioSection>
 			<BioSection>
 				<BioYear>2022</BioYear>
 				researcher,{' '}
 				<Link href = "https://www.facebook.com/fptunilab">
-					Researcher, FPT SAP Laboratory
+					Researcher, FPT SAP Laboratory (Computer Vision).
+					
 				</Link>
 			</BioSection>
 			<BioSection>
 				<BioYear>2022</BioYear>
 				administrator,{' '}
 				<Link href = "https://www.facebook.com/code.mely">
-					Aministrator, Supervisor, Code mely
+					Aministrator, Organization Supervisor and Advisor, Code mely.
+					
 				</Link>
 			</BioSection>
 			<BioSection>
 				<BioYear>2022</BioYear>
 				Volunteer,{' '}
 				<Link href = "https://bedaoteam.github.io/?fbclid=IwAR3_jWcy1xcbmJBhcVjYYEYnMOAjbbSVxYU1Es0d-Qpbq2WM6W9qMwnrL80">
-					Vonlunteer, Bedao contest
+					Vonlunteer, Bedao contest.
+					
 				</Link>
 			</BioSection>
 			<BioSection>
 				<BioYear>2022</BioYear>
-				Moderator, Viet Nam Olympiad in Informatics Community
+				Moderator, Viet Nam Olympiad in Informatics Community.
+				
 			</BioSection>
 		</Section>
 
@@ -119,25 +130,32 @@ const Page = () => {
 			</Heading>
 			<List>
 				<ListItem>
-					- Artificial Neural Network
+					- Algorithms optimization
+					
 				</ListItem>
 				<ListItem>
 					- Recurrent Neural Network
+					
 				</ListItem>
 				<ListItem>
 					- Quantum Machine Learning
+					
 				</ListItem>
 				<ListItem>
 					- Embedded System integrated with AI
+					
 				<'ListItem>
 				<ListItem>
 					- Data Structures & Algorithms
+
 				<'ListItem>
 				<ListItem>
 					- version control using git
+					
 				</ListItem>
 				<ListItem>
 					bash commands control
+					
 				</ListItem>
 			</List>
 		</Section>
