@@ -6,7 +6,7 @@ import Layout from '../components/layouts/article'
 import { ChevronRightIcon } from '@chakra-ui/icons'
 import { BioSection, BioYear } from '../components/bio'
 import { GridItem } from '../components/grid-item'
-import { IoLogoTwitter, IoLogoInstagram, IoLogoFacebook, IoLogoGithub, IoLogoLinkedin} from 'react-icons/io5'
+import {IoLogoGithub, IoLogoLinkedin, IoLogoTwitter, IoCodeSlashSharp, IoLogoInstagram, IoLogoFacebook} from 'react-icons/io5'
 import {SiCodewars} from 'react-icons/si'
 
 const Page = () => {
@@ -22,7 +22,7 @@ const Page = () => {
 				<Heading as = "h2" variant = "page-title">
 					Edward (An Le) Hoang
 				</Heading>
-					<p>Someone who loves all things tech ( Learner / Researcher ) </p>
+					<p>Someone who loves tweaking ^^ </p>
 			</Box>
 			<Box flexShrink ={0} mt = {{base: 4, md: 0}} ml = {{md: 6}} align = "center">
 				<Image borderColor = "whiteAlpha.800" 
@@ -41,7 +41,7 @@ const Page = () => {
 			<Heading as = "h3" variant = "section-title">
 				Work 
 			</Heading>
-			<Paragraph>I'm a sophomore and studying for a bachelor's degree in Artificial Intelligence from FPT University. My skills are broad in Python, C++, Java, Data Science and Artificial Intelligence. I am particularly interested in Natural Language Processing and Reinforcement Learning. I am also a competitive programmer who is always curious about data structures and algorithms.</Paragraph>
+			<Paragraph>I'm a junior taking a bachelor's degree in Artificial Intelligence at FPT University as well as a competitive programmer, who is really intrigued by analyzing algorithms and data structures problems. Over the years, I've gain some experience in C++, Python, Java, Data structures & Algorithms, bash, git and, most importantly, Deep Learning. At this juncture, Quantum Machine Learning is really fascinating to me and I'm trying my best to extend my knowledge about this field.</Paragraph>
 			<Box align = "center" my = {4}>
 				<NextLink href = "/works">
 					<Button rightIcon = {<ChevronRightIcon />} colorScheme = "teal">
@@ -69,19 +69,15 @@ const Page = () => {
 			</BioSection>
 			<BioSection>
 				<BioYear>2020</BioYear>
-				Administrator, Toan nhan biet thong hieu
+				Graduate, LeLoi highschool
 			</BioSection>
 			<BioSection>
 				<BioYear>2020</BioYear>
-				Graduated from Le Loi highschool
-			</BioSection>
-			<BioSection>
-				<BioYear>2020</BioYear>
-				Student, Bachelor of Artificial Intelligence at FPT university (class of 2024)
+				Student, Bachelor of Computer Science, concentrate on Artificial Intelligence - FPT university (class of 2024)
 			</BioSection>
 			<BioSection>
 				<BioYear>2022</BioYear>
-				Contestant, ACM ICPC Vietnam National 2021
+				Contestant, ACM-ICPC Vietnam National Contest 2021
 			</BioSection>
 			<BioSection>
 				<BioYear>2022</BioYear>
@@ -94,27 +90,36 @@ const Page = () => {
 				<BioYear>2022</BioYear>
 				researcher,{' '}
 				<Link href = "https://www.facebook.com/fptunilab">
-					FPT SAP Laboratory
+					Researcher, FPT SAP Laboratory
 				</Link>
 			</BioSection>
 			<BioSection>
 				<BioYear>2022</BioYear>
 				administrator,{' '}
 				<Link href = "https://www.facebook.com/code.mely">
-					Code mely
+					Aministrator, Supervisor, Code mely
 				</Link>
 			</BioSection>
 			<BioSection>
 				<BioYear>2022</BioYear>
 				Volunteer,{' '}
 				<Link href = "https://bedaoteam.github.io/?fbclid=IwAR3_jWcy1xcbmJBhcVjYYEYnMOAjbbSVxYU1Es0d-Qpbq2WM6W9qMwnrL80">
-					Bedao contest
+					Vonlunteer, Bedao contest
 				</Link>
 			</BioSection>
 			<BioSection>
 				<BioYear>2022</BioYear>
-				Contestant, FPTU Hackathon 2022
+				Moderator, Viet Nam Olympiad in Informatics Community
 			</BioSection>
+		</Section>
+
+		<Section delay = {0.3}>
+			<Heading as= "h3" variant = "section-title">
+				Fields of interest:
+			</Heading>
+			<Paragraph>
+				Artificial Neural Network, Recurrent Neural Network, Quantum Machine Learning, Embedded System integrated with AI, Data Structures & Algorithms, version control using git, bash commands control.
+			</Paragraph>
 		</Section>
 
 		<Section delay = {0.3}>
@@ -122,21 +127,21 @@ const Page = () => {
 				My hobbies
 			</Heading>
 			<Paragraph>
-				Solving rubik, Competitive coding, Photograph, {' '}
+				Plastic modeling, Solving logic quizzes, Photographing, {' '}
 				<Link href = "https://www.codewars.com/users/lehoangan2906">
 					Coding
 				</Link>
-				, Machine Learning
+				, Reading, riding bike, music appreciating
 			</Paragraph>
 		</Section>
 		<Section delay = {0.3}>
 			<Heading as = "h3" variant = "section-title">
-				On the web
+				On the Internet
 			</Heading>
 			<List>
 				<ListItem>
-					<Link href = "https://github.com/lehoangan2906" target = "_blank">
-						<Button variant="ghost" colorScheme="teal" leftIcon = {<Icon as = {IoLogoGithub}/>}>@lehoangan2906</Button>
+					<Link href = "https://discord.gg/b7KrXfpp" target = "_blank">
+						<Button variant="ghost" colorScheme="teal" leftIcon = {<Icon as = {IoCodeSlashSharp}/>}>From VNOI with ❤️</Button>
 					</Link>
 				</ListItem>
 				<ListItem>
@@ -147,11 +152,6 @@ const Page = () => {
 				<ListItem>
 					<Link href = "https://www.facebook.com/le.hoangan.182940/" target = "_blank">
 						<Button variant="ghost" colorScheme="teal" leftIcon = {<Icon as = {IoLogoFacebook}/>}>@lehoangan</Button>
-					</Link>
-				</ListItem>
-				<ListItem>
-					<Link href = "https://www.instagram.com/__lehoangan/" target = "_blank">
-						<Button variant="ghost" colorScheme="teal" leftIcon = {<Icon as = {IoLogoInstagram}/>}>@_lehoangan</Button>
 					</Link>
 				</ListItem>
 				<ListItem>
