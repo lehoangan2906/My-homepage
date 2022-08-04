@@ -144,7 +144,7 @@ const Page = () => {
 				<ListItem>
 					- Embedded System integrated with AI
 					
-				<'ListItem>
+				</ListItem>
 				<ListItem>
 					- Data Structures & Algorithms
 
