@@ -131,9 +131,11 @@ const Page = () => {
 
 			<BioSection>
 				<BioYear>2022</BioYear>
-				Moderator, {' '}
-				Viet Nam Olympiad in Informatics Community.
-				
+				Moderator,{' '}
+				<Link href = "https://vnoi.info/">
+					Viet Nam Olympiad in Informatics Community.
+					
+				</Link>
 			</BioSection>
 		</Section>
 
