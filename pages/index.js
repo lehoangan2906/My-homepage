@@ -42,7 +42,7 @@ const Page = () => {
 				My brief introduction 
 			</Heading>
 			<Paragraph>
-				I'm a junior taking a bachelor's degree in Artificial Intelligence at FPT University as well as a competitive programmer, who is really intrigued by analyzing algorithms and data structures problems. Over the years, I've gain some experience in C++, Python, Java, Data structures & Algorithms, bash, git and, most importantly, Deep Learning. At this juncture, Quantum Machine Learning is really fascinating to me and I'm trying my best to extend my knowledge about this field.
+					I'm a junior taking a bachelor's degree in Artificial Intelligence at FPT University as well as a competitive programmer, who is really intrigued by analyzing algorithms and data structures problems. Over the years, I've gained some experience in C++, Python, Java, Data structures & Algorithms, bash, git, and, most importantly, Deep Learning. At this juncture, Quantum Machine Learning is really fascinating to me and I'm trying my best to extend my knowledge in this field.
 			</Paragraph>
 			<Box align = "center" my = {4}>
 				<NextLink href = "/works">
