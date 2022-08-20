@@ -190,7 +190,7 @@ const Page = () => {
 			</Heading>
 			<List>
 				<ListItem>
-					<Link href = "https://discord.gg/b7KrXfpp" target = "_blank">
+					<Link href = "https://discord.com/invite/yU5tcTjG" target = "_blank">
 						<Button variant="ghost" colorScheme="teal" leftIcon = {<Icon as = {IoCodeSlashSharp}/>}>From VNOI with ❤️</Button>
 					</Link>
 				</ListItem>
