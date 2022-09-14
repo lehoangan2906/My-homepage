@@ -209,6 +209,11 @@ const Page = () => {
 						<Button variant="ghost" colorScheme="teal" leftIcon = {<Icon as = {IoLogoLinkedin}/>}>@Edward_Hoang</Button>
 					</Link>
 				</ListItem>
+				<ListItem>
+					<Link href = "https://github.com/lehoangan2906" target = "_blank">
+						<Button variant = "ghost" colorScheme = "teal" leftIcon = {<Icon as = {IoLogoGithub}/>}>@darkksilver</Button>
+					</Link>
+				</ListItem>
 			</List>
 		</Section>
     </Container>
