@@ -31,7 +31,7 @@ const Page = () => {
 				maxWidth = "100px" 
 				display = "inline-block" 
 				borderRadius = "full" 
-				src = "/images/9665E4B8-7D04-4EBA-902F-09F36AAA0072_1_105_c.jpeg" 
+				src = "/images/4E69F857-5FA8-4BDB-9C3C-22943FCF5C48_1_105_c.jpeg" 
 				alt = "profile image"
 				/>
 			</Box>
