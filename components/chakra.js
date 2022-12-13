@@ -3,7 +3,7 @@ import {
   cookieStorageManagerSSR,
   localStorageManager
 } from '@chakra-ui/react'
-import theme from '../libs/theme'
+import theme from '../libs/theme.js'
 
 export default function Chakra({ cookies, children }) {
   const colorModeManager =
