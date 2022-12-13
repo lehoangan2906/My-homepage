@@ -5,6 +5,12 @@ import Layout from "../components/layouts/article";
 
 import thumbfpt from '../public/images/works/fpt.png'
 import project1 from '../public/images/contents/calculator.png'
+import project2 from '../public/images/contents/Screenshot+2022-08-10+at+15.58.02.png'
+import project3 from '../public/images/contents/51gceMb0zSL._AC_SY780_.jpg'
+import project4 from '../public/images/contents/1488-human-pose-estimation-ai-fitness.png'
+import project5 from '../public/images/contents/s4img2.png'
+import project6 from '../public/images/contents/1_7cuAqjQ97x1H_sBIeAVVZg.png'
+import project7 from '../public/images/contents/81gm17Art8L.jpg'
 
 const Works = () => {
     return (
@@ -42,7 +48,7 @@ const Works = () => {
                     <GridItem 
                         id="project2" 
                         title="Text to images application using Stable Diffusion" 
-                        thumbnail={} 
+                        thumbnail={project2} 
                         href = "https://bit.ly/Text-to-images-using-Stable-Diffusion"
                         />
                 </Section>
@@ -53,7 +59,7 @@ const Works = () => {
                     <GridItem 
                         id="project3" 
                         title="AI model to play Super Mario Bros using Reinforcement Learning" 
-                        thumbnail={} 
+                        thumbnail={project3} 
                         href = "https://bit.ly/Super-Mario-Bros-Reinforcement-Learning"
                         />
                 </Section>
@@ -64,7 +70,7 @@ const Works = () => {
                     <GridItem 
                         id="project4" 
                         title="Personal Fitness assistant application project" 
-                        thumbnail={} 
+                        thumbnail={project4} 
                         href = "bit.ly/fitness-posture-detection"
                         />
                 </Section>
@@ -75,7 +81,7 @@ const Works = () => {
                     <GridItem 
                         id="project5" 
                         title="Image to hand drawing picture" 
-                        thumbnail={} 
+                        thumbnail={project5} 
                         href = "bit.ly/Image-to-hand-drawing"
                         />
                 </Section>
@@ -86,7 +92,7 @@ const Works = () => {
                     <GridItem 
                         id="project6" 
                         title="Research on Multi-Objective Reinforcement Learning application on recommender system" 
-                        thumbnail={} 
+                        thumbnail={project6} 
                         href = ""
                         />
                 </Section>
@@ -97,7 +103,7 @@ const Works = () => {
                     <GridItem 
                         id="project7" 
                         title="Gemstone classification application project" 
-                        thumbnail={} 
+                        thumbnail={project7} 
                         href = "bit.ly/Gemstone-classification"
                         />
                 </Section>
