@@ -1,6 +1,7 @@
 import { Container, Heading, SimpleGrid, Divider } from "@chakra-ui/react";
 import Section from '../components/section'
 import { GridItem } from "../components/grid-item";
+import { WorkGridItem } from "../components/grid-item";
 import Layout from "../components/layouts/article";
 
 import thumbfpt from '../public/images/works/fpt.png'
@@ -12,106 +13,83 @@ import project5 from '../public/images/contents/s4img2.png'
 import project6 from '../public/images/contents/1_7cuAqjQ97x1H_sBIeAVVZg.png'
 import project7 from '../public/images/contents/81gm17Art8L.jpg'
 
-const Works = () => {
-    return (
-        <Layout>
-        <Container>
-            <Heading as = "h3" fontsize = {20} mb = {4}>
-                Works
-            </Heading>
+const Works = () => (
 
-            <SimpleGrid columns = {[1, 1, 2]} gap = {6}>
-                <Section delay = {0.2}>
-                    <GridItem id="FPT" title="Student" thumbnail={thumbfpt}>
-                        I am a student at FPT University, major in Computer Science and Aritificial Intelligence
-                    </GridItem>
-                </Section>
-            </SimpleGrid>
+    <Layout title="Works">
 
-            <Heading as="h3" fontSize={20} mb={4}>
-                Projects
-            </Heading>
+      <Container>
 
-            <SimpleGrid columns = {[1, 1, 2]} gap = {6}>
-                <Section delay = {0.2}>
-                    <GridItem 
-                        id="project1" 
-                        title="Calculator with Graphic User Interface using Python" 
-                        thumbnail={project1} 
-                        href = "https://github.com/lehoangan2906/Playground/tree/main/calculator"
-                        />
-                </Section>
-            </SimpleGrid>
+        <Heading as="h3" fontSize={20} mb={4}>
+          Works
+        </Heading>
+  
+        <SimpleGrid columns={[1, 1, 2]} gap={6}>
+          <Section>
+            <WorkGridItem id="FPT" title="Student" thumbnail={thumbfpt}>
+                I am a student at FPT University, major in Computer Science and Aritificial Intelligence
+            </WorkGridItem>
+          </Section>
+        </SimpleGrid>
+  
+        <Section delay={0.2}>
+          <Divider my={6} />
+  
+          <Heading as="h3" fontSize={20} mb={4}>
+            Projects
+          </Heading>
+        </Section>
+  
+        <SimpleGrid columns={[1, 1, 2]} gap={6}>
+          <Section delay={0.3}>
+            <WorkGridItem id="project1" thumbnail={project1} title="Calculator with Graphic User Interface using Python">
+                https://github.com/lehoangan2906/Playground/tree/main/calculator
+            </WorkGridItem>
+          </Section>
 
-            <SimpleGrid columns = {[1, 1, 2]} gap = {6}>
-                <Section delay = {0.2}>
-                    <GridItem 
-                        id="project2" 
-                        title="Text to images application using Stable Diffusion" 
-                        thumbnail={project2} 
-                        href = "https://bit.ly/Text-to-images-using-Stable-Diffusion"
-                        />
-                </Section>
-            </SimpleGrid>
+          <Section delay={0.3}>
+            <WorkGridItem
+              id="project2"
+              thumbnail={project2}
+              title="Text to images application using Stable Diffusion"
+            >
+               I created an application that capable of generating images from texts with the help of Stable Diffusion - an open source SOTA model for text to image generation from Stability AI. My project was done with the help of Pytorch, Tkinter.
+            </WorkGridItem>
+          </Section>
 
-            <SimpleGrid columns = {[1, 1, 2]} gap = {6}>
-                <Section delay = {0.2}>
-                    <GridItem 
-                        id="project3" 
-                        title="AI model to play Super Mario Bros using Reinforcement Learning" 
-                        thumbnail={project3} 
-                        href = "https://bit.ly/Super-Mario-Bros-Reinforcement-Learning"
-                        />
-                </Section>
-            </SimpleGrid>
+          <Section delay={0.3}>
+            <WorkGridItem id="project3" thumbnail={project3} title="AI model to play Super Mario Bros using Reinforcement Learning">
+            I created a system to learn and play Super Mario using Reinforcement Learning. My project was done with the help of Pytorch, OpenAI Gym, gym super-mario-bros, Nes Py, PPO algorithm.
+            </WorkGridItem>
+          </Section>
 
-            <SimpleGrid columns = {[1, 1, 2]} gap = {6}>
-                <Section delay = {0.2}>
-                    <GridItem 
-                        id="project4" 
-                        title="Personal Fitness assistant application project" 
-                        thumbnail={project4} 
-                        href = "bit.ly/fitness-posture-detection"
-                        />
-                </Section>
-            </SimpleGrid>
+        <Section delay={0.3}>
+            <WorkGridItem id="project4" thumbnail={project4} title="Personal Fitness assistant application project">
+            I have created a system capable of helping practitioners in detecting and fix incorrect fitness poses in real-time. My project was created with the help of Mediapipe-pose technology from google and LSTM network.
+            </WorkGridItem>
+          </Section>
 
-            <SimpleGrid columns = {[1, 1, 2]} gap = {6}>
-                <Section delay = {0.2}>
-                    <GridItem 
-                        id="project5" 
-                        title="Image to hand drawing picture" 
-                        thumbnail={project5} 
-                        href = "bit.ly/Image-to-hand-drawing"
-                        />
-                </Section>
-            </SimpleGrid>
+          <Section delay={0.3}>
+            <WorkGridItem id="project5" thumbnail={project5} title="Image to hand drawing picture">
+            I created a program that capable of detecting corners and shades of an image and transforming it into a hand-drawing type of image. In this project, I applied python and the library OpenCV.
+            </WorkGridItem>
+          </Section>
 
-            <SimpleGrid columns = {[1, 1, 2]} gap = {6}>
-                <Section delay = {0.2}>
-                    <GridItem 
-                        id="project6" 
-                        title="Research on Multi-Objective Reinforcement Learning application on recommender system" 
-                        thumbnail={project6} 
-                        href = ""
-                        />
-                </Section>
-            </SimpleGrid>
+          <Section delay={0.3}>
+            <WorkGridItem id="project6" thumbnail={project6} title="Research on Multi-Objective Reinforcement Learning application on recommender system">
+            This is my personal research project, the project focuses on finding the multi-objective optimal solution to the recommendation problem using reinforcement learning. The project is currently in the literature review stage.
+            </WorkGridItem>
+          </Section>
 
-            <SimpleGrid columns = {[1, 1, 2]} gap = {6}>
-                <Section delay = {0.2}>
-                    <GridItem 
-                        id="project7" 
-                        title="Gemstone classification application project" 
-                        thumbnail={project7} 
-                        href = "bit.ly/Gemstone-classification"
-                        />
-                </Section>
-            </SimpleGrid>
+          <Section delay={0.3}>
+            <WorkGridItem id="project7" thumbnail={project7} title="Gemstone classification application project">
+            Our research team created a system capable of helping people identify gemstones in real-time using a mobile application. This project is an actual, contracted project between our research lab and a company called Foxcode.
+            </WorkGridItem>
+          </Section>
 
-        </Container>
-        </Layout>
-    )
-}
+        </SimpleGrid>
+      </Container>
+    </Layout>
+)
 
 export default Works
+export { getServerSideProps } from '../components/chakra'
