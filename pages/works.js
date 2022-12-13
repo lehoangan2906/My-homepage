@@ -51,6 +51,7 @@ const Works = () => (
               id="project2"
               thumbnail={project2}
               title="Text to images application using Stable Diffusion"
+              href = "https://bit.ly/Text-to-images-using-Stable-Diffusion"
             >
                I created an application that capable of generating images from texts with the help of Stable Diffusion - an open source SOTA model for text to image generation from Stability AI. My project was done with the help of Pytorch, Tkinter.
             </WorkGridItem>
