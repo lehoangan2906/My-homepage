@@ -37,6 +37,72 @@ const Works = () => {
                 </Section>
             </SimpleGrid>
 
+            <SimpleGrid columns = {[1, 1, 2]} gap = {6}>
+                <Section delay = {0.2}>
+                    <GridItem 
+                        id="project2" 
+                        title="Text to images application using Stable Diffusion" 
+                        thumbnail={} 
+                        href = "https://bit.ly/Text-to-images-using-Stable-Diffusion"
+                        />
+                </Section>
+            </SimpleGrid>
+
+            <SimpleGrid columns = {[1, 1, 2]} gap = {6}>
+                <Section delay = {0.2}>
+                    <GridItem 
+                        id="project3" 
+                        title="AI model to play Super Mario Bros using Reinforcement Learning" 
+                        thumbnail={} 
+                        href = "https://bit.ly/Super-Mario-Bros-Reinforcement-Learning"
+                        />
+                </Section>
+            </SimpleGrid>
+
+            <SimpleGrid columns = {[1, 1, 2]} gap = {6}>
+                <Section delay = {0.2}>
+                    <GridItem 
+                        id="project4" 
+                        title="Personal Fitness assistant application project" 
+                        thumbnail={} 
+                        href = "bit.ly/fitness-posture-detection"
+                        />
+                </Section>
+            </SimpleGrid>
+
+            <SimpleGrid columns = {[1, 1, 2]} gap = {6}>
+                <Section delay = {0.2}>
+                    <GridItem 
+                        id="project5" 
+                        title="Image to hand drawing picture" 
+                        thumbnail={} 
+                        href = "bit.ly/Image-to-hand-drawing"
+                        />
+                </Section>
+            </SimpleGrid>
+
+            <SimpleGrid columns = {[1, 1, 2]} gap = {6}>
+                <Section delay = {0.2}>
+                    <GridItem 
+                        id="project6" 
+                        title="Research on Multi-Objective Reinforcement Learning application on recommender system" 
+                        thumbnail={} 
+                        href = ""
+                        />
+                </Section>
+            </SimpleGrid>
+
+            <SimpleGrid columns = {[1, 1, 2]} gap = {6}>
+                <Section delay = {0.2}>
+                    <GridItem 
+                        id="project7" 
+                        title="Gemstone classification application project" 
+                        thumbnail={} 
+                        href = "bit.ly/Gemstone-classification"
+                        />
+                </Section>
+            </SimpleGrid>
+
         </Container>
         </Layout>
     )
