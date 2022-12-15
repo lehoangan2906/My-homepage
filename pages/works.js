@@ -6,7 +6,7 @@ import Layout from "../components/layouts/article";
 
 import thumbfpt from '../public/images/works/fpt.png'
 import thumbvnoi from '../public/images/works/Screenshot 2022-12-15 at 21.44.25.png'
-import thumbbedao from '../public/images/work319630955_471466305043331_7698908542795191_n.jpg'
+import thumbbedao from '../public/images/works/319630955_471466305043331_7698908542795191_n.jpg'
 
 import project1 from '../public/images/contents/calculator.png'
 import project2 from '../public/images/contents/Screenshot+2022-08-10+at+15.58.02.png'
