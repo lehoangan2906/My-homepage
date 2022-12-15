@@ -14,7 +14,7 @@ const Page = () => {
 	   <Layout> 
       	<Container>
       	<Box borderRadius = "lg" bg = {useColorModeValue('whiteAlpha.500', 'whiteAlpha.200')} p = {3}mb = {6} align = "center">
-	   		Ciao, I&apos;m darkksilver, your CS mate from Vietnam 😊
+	   		Ciao, I&apos;m darkksilver 😊
 		</Box> 
 
 		<Box display = {{md: 'flex'}}>
@@ -60,7 +60,7 @@ const Page = () => {
 			</Heading>
 			<BioSection>
 				<BioYear>2002</BioYear>
-				Say hi to the life, Thanh Hoa (province), Vietnam.
+				I was born in Thanh Hoa (province), Vietnam.
 				
 			</BioSection>
 
