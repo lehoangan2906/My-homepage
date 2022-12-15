@@ -33,17 +33,13 @@ const Works = () => (
                 I am a student at FPT University, major in Computer Science and Aritificial Intelligence.
             </WorkGridItem>
           </Section>
-        </SimpleGrid>
 
-        <SimpleGrid columns={[1, 1, 2]} gap={6}>
           <Section>
             <WorkGridItem id="VNOI" title="Moderator" thumbnail={thumbvnoi}>
                 I am volunteering at Vietnam Olympiads in Informatics community.
             </WorkGridItem>
           </Section>
-        </SimpleGrid>
 
-        <SimpleGrid columns={[1, 1, 2]} gap={6}>
           <Section>
             <WorkGridItem id="Bedao" title="Designer" thumbnail={thumbbedao}>
                 I am volunteering at Bedao contest - a team of individuals who love competitive programming in particular and coding in general.
