@@ -5,6 +5,9 @@ import { WorkGridItem } from "../components/grid-item";
 import Layout from "../components/layouts/article";
 
 import thumbfpt from '../public/images/works/fpt.png'
+import thumbvnoi from '../public/images/works/Screenshot 2022-12-15 at 21.44.25.png'
+import thumbbedao from '../public/images/work319630955_471466305043331_7698908542795191_n.jpg'
+
 import project1 from '../public/images/contents/calculator.png'
 import project2 from '../public/images/contents/Screenshot+2022-08-10+at+15.58.02.png'
 import project3 from '../public/images/contents/51gceMb0zSL._AC_SY780_.jpg'
@@ -27,7 +30,23 @@ const Works = () => (
         <SimpleGrid columns={[1, 1, 2]} gap={6}>
           <Section>
             <WorkGridItem id="FPT" title="Student" thumbnail={thumbfpt}>
-                I am a student at FPT University, major in Computer Science and Aritificial Intelligence
+                I am a student at FPT University, major in Computer Science and Aritificial Intelligence.
+            </WorkGridItem>
+          </Section>
+        </SimpleGrid>
+
+        <SimpleGrid columns={[1, 1, 2]} gap={6}>
+          <Section>
+            <WorkGridItem id="VNOI" title="Moderator" thumbnail={thumbvnoi}>
+                I am volunteering at Vietnam Olympiads in Informatics community.
+            </WorkGridItem>
+          </Section>
+        </SimpleGrid>
+
+        <SimpleGrid columns={[1, 1, 2]} gap={6}>
+          <Section>
+            <WorkGridItem id="Bedao" title="Designer" thumbnail={thumbbedao}>
+                I am volunteering at Bedao contest - a team of individuals who love competitive programming in particular and coding in general.
             </WorkGridItem>
           </Section>
         </SimpleGrid>
