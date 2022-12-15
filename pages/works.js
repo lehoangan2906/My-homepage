@@ -12,6 +12,7 @@ import project4 from '../public/images/contents/1488-human-pose-estimation-ai-fi
 import project5 from '../public/images/contents/s4img2.png'
 import project6 from '../public/images/contents/1_7cuAqjQ97x1H_sBIeAVVZg.png'
 import project7 from '../public/images/contents/81gm17Art8L.jpg'
+import project8 from '../public/images/contents/Screenshot 2022-12-15 at 21.30.32.png'
 
 const Works = () => (
 
@@ -84,6 +85,12 @@ const Works = () => (
           <Section delay={0.3}>
             <WorkGridItem id="project7" thumbnail={project7} title="Gemstone classification application project">
             Our research team created a system capable of helping people identify gemstones in real-time using a mobile application. This project is an actual, contracted project between our research lab and a company called Foxcode.
+            </WorkGridItem>
+          </Section>
+
+            <Section delay={0.3}>
+            <WorkGridItem id="project8" thumbnail={project8} title="Stock prices trend prediction">
+                I used LSTM to predict trend (not values) of stock prices, thereby helping people to make the right analysis and investment.
             </WorkGridItem>
           </Section>
 
