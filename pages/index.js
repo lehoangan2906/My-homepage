@@ -138,31 +138,22 @@ const Page = () => {
 			</Heading>
 			<List>
 				<ListItem>
-					- Algorithms optimization
-					
+					- Using Reinforcement Learning to train AI model to play video games
+				
 				</ListItem>
+
 				<ListItem>
-					- Recurrent Neural Network
-					
-				</ListItem>
+					- Graph Neural Network applications in Fintech
+	
 				<ListItem>
-					- Quantum Machine Learning
-					
-				</ListItem>
+
 				<ListItem>
-					- Embedded System integrated with AI
-					
-				</ListItem>
-				<ListItem>
-					- Data Structures & Algorithms
+					- Using Deep Learning to improve performance of low computing powered in robotics
 
 				</ListItem>
+
 				<ListItem>
-					- Version control using git
-					
-				</ListItem>
-				<ListItem>
-					- Bash commands
+					- Algorithms optimization
 					
 				</ListItem>
 			</List>
@@ -173,7 +164,7 @@ const Page = () => {
 				My hobbies
 			</Heading>
 			<Paragraph>
-				Plastic modeling, Logic quizzes solving, Photographing, Coding, Reading, Bike riding, Music appreciating
+				Plastic modeling, Photographing, Coding, Reading, Bike riding, Violin playing
 			</Paragraph>
 		</Section>
 		<Section delay = {0.3}>
