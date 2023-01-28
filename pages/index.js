@@ -126,7 +126,7 @@ const Page = () => {
 				Machine Learning Engineer Intern, {' '}
 				<Link href = "https://finpros.vn/">
 					Finpros
-				<\Link>
+				</Link>
 			</BioSection>
 
 		</Section>
@@ -145,7 +145,7 @@ const Page = () => {
 				<ListItem>
 					- Graph Neural Network applications in Fintech
 	
-				<ListItem>
+				</ListItem>
 
 				<ListItem>
 					- Using Deep Learning to improve performance of low computing powered in robotics
