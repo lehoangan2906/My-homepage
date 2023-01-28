@@ -138,8 +138,14 @@ const Page = () => {
 					
 				</Link>
 			</BioSection>
-		</Section>
 
+			<BioSection>
+				<BioYear>2022</BioYear>
+				Machine Learning Engineer Intern
+			</BioSection>
+
+		</Section>
+		
 		<Section delay = {0.3}>
 			<Heading as= "h3" variant = "section-title">
 				Fields of interest:
