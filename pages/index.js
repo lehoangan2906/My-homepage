@@ -114,24 +114,6 @@ const Page = () => {
 
 			<BioSection>
 				<BioYear>2022</BioYear>
-				Administrator, Organization Supervisor and Advisor{' '}
-				<Link href = "https://www.facebook.com/code.mely">
-					Code mely.
-					
-				</Link>
-			</BioSection>
-
-			<BioSection>
-				<BioYear>2022</BioYear>
-				Volunteer,{' '}
-				<Link href = "https://bedaoteam.github.io/?fbclid=IwAR3_jWcy1xcbmJBhcVjYYEYnMOAjbbSVxYU1Es0d-Qpbq2WM6W9qMwnrL80">
-					Bedao contest.
-					
-				</Link>
-			</BioSection>
-
-			<BioSection>
-				<BioYear>2022</BioYear>
 				Moderator,{' '}
 				<Link href = "https://vnoi.info/">
 					Viet Nam Olympiad in Informatics Community.
@@ -141,7 +123,10 @@ const Page = () => {
 
 			<BioSection>
 				<BioYear>2022</BioYear>
-				Machine Learning Engineer Intern
+				Machine Learning Engineer Intern, {' '}
+				<Link href = "https://finpros.vn/">
+					Finpros
+				<\Link>
 			</BioSection>
 
 		</Section>
