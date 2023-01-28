@@ -40,11 +40,6 @@ const Works = () => (
             </WorkGridItem>
           </Section>
 
-          <Section>
-            <WorkGridItem id="Bedao" title="Designer" thumbnail={thumbbedao}>
-                I am volunteering at Bedao contest - a team of individuals who love competitive programming in particular and coding in general.
-            </WorkGridItem>
-          </Section>
         </SimpleGrid>
   
         <Section delay={0.2}>
