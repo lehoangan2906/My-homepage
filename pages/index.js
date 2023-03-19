@@ -14,7 +14,7 @@ const Page = () => {
 	   <Layout> 
       	<Container>
       	<Box borderRadius = "lg" bg = {useColorModeValue('whiteAlpha.500', 'whiteAlpha.200')} p = {3}mb = {6} align = "center">
-	   		Ciao, I&apos;m darkksilver 😊
+	   		Ciao, I&apos;m Edward Hoang 😊
 		</Box> 
 
 		<Box display = {{md: 'flex'}}>
@@ -22,7 +22,7 @@ const Page = () => {
 				<Heading as = "h2" variant = "page-title">
 					Edward (An Le) Hoang
 				</Heading>
-					<p>Someone who loves tweaking ^^ </p>
+					<p>Someone who loves tech ^^ </p>
 			</Box>
 			<Box flexShrink ={0} mt = {{base: 4, md: 0}} ml = {{md: 6}} align = "center">
 				<Image borderColor = "whiteAlpha.800" 
@@ -121,10 +121,18 @@ I'm a junior taking a bachelor's degree in Artificial Intelligence at FPT Univer
 			</BioSection>
 
 			<BioSection>
-				<BioYear>2022</BioYear>
+				<BioYear>2023</BioYear>
 				Machine Learning Engineer Intern, {' '}
 				<Link href = "https://finpros.vn/">
 					Finpros
+				</Link>
+			</BioSection>
+
+			<BioSection>
+				<BioYear>2023</BioYear>
+				MicroMaster in Statistics and Data Science, {' '}
+				<Link href = "https://micromasters.mit.edu/ds/">
+					MIT Institute for Data, Systems and Society
 				</Link>
 			</BioSection>
 
@@ -163,7 +171,7 @@ I'm a junior taking a bachelor's degree in Artificial Intelligence at FPT Univer
 				My hobbies
 			</Heading>
 			<Paragraph>
-				Plastic modeling, Photographing, Coding, Reading, Bike riding, Violin playing
+				Plastic modeling, Photographing, Coding, Reading, Bike riding, and I do love cat a lot.
 			</Paragraph>
 		</Section>
 		<Section delay = {0.3}>
