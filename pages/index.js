@@ -61,6 +61,8 @@ Currently, I&apos;m putting my robot passion to the test as a DL&Robotics Intern
 			<Heading as = "h3" variant = "section-title"> 
 				Bio 
 			</Heading>
+
+			<div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start' }}>
 			<BioSection>
 				<BioYear>2002</BioYear>
 				I was born in Thanh Hoa (province), Vietnam.
@@ -92,11 +94,8 @@ Currently, I&apos;m putting my robot passion to the test as a DL&Robotics Intern
 
 			<BioSection>
 				<BioYear>2022</BioYear>
-				Undergrad Researcher,{' '}
-				<Link href = "https://www.facebook.com/fptunilab">
-					FPT SAP Laboratory (Computer Vision).
-					
-				</Link>
+				Undergrad Researcher, 
+					FPT SAP Laboratory
 			</BioSection>
 
 
@@ -123,6 +122,7 @@ Currently, I&apos;m putting my robot passion to the test as a DL&Robotics Intern
 				<BioYear> 2024 </BioYear>
 				Deep Learning & Robotics Engineer Intern, Viettel Aerospace Institute
 			</BioSection>
+			</div>
 
 		</Section>
 		
