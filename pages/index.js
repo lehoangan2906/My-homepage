@@ -42,8 +42,12 @@ const Page = () => {
 				My brief introduction 
 			</Heading>
 			<Paragraph>
-I'm a junior taking a bachelor's degree in Artificial Intelligence at FPT University as well as Micromaster Program in Statistics and Data Science at MIT. Over the years, I've gained some experience in Python, C++, Java, Data structures & Algorithms, bash, git, and, most importantly, Deep Learning. At this juncture, Quantitative trading using Machine Learning is really fascinating to me and I'm trying my best to extend my knowledge in this field.
-			</Paragraph>
+	   		Hi there! Lê Hoàng An (or Edward Hoang, whichever floats your boat) at your service.
+
+At 22, I'm gearing up for my final year as an Information Technology student, but honestly, AI is where my heart truly lies.  Specifically, I'm fascinated with how Reinforcement Learning can empower robots to make smart decisions, adapting and thriving in any situation. (World domination not included... mostly.)
+
+Currently, I&apos;m putting my robot passion to the test as a DL&Robotics Intern at Viettel Aerospace Institute. This portfolio is my space to showcase my projects, explore crazy ideas, and maybe even share some (hopefully impressive) robot dance moves.  Who knows, maybe we share a love for AI, learning! So come on in, let&apos;s geek out and see where the conversation takes us!
+	   		</Paragraph>
 			<Box align = "center" my = {4}>
 				<NextLink href = "/works">
 					<Button rightIcon = {<ChevronRightIcon />} colorScheme = "teal">
