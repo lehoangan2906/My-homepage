@@ -68,25 +68,14 @@ Currently, I&apos;m putting my robot passion to the test as a DL&Robotics Intern
 			</BioSection>
 
 			<BioSection>
-				<BioYear>2017</BioYear>
-				Student, LeLoi highschool.
+				<BioYear>2017 - 2020</BioYear>
+				Student, LeLoi highschool - Concentrated in Information Technology and Mathematrics.
 				
 			</BioSection>
 
-			<BioSection>
-				<BioYear>2019</BioYear>
-				Aministrator, Toanmath.com
-
-			</BioSection>
 
 			<BioSection>
-				<BioYear>2020</BioYear>
-				Graduate, LeLoi highschool.
-				
-			</BioSection>
-
-			<BioSection>
-				<BioYear>2020</BioYear>
+				<BioYear>2020 - 2024</BioYear>
 				Student, Bachelor of Computer Science, concentrate on Artificial Intelligence - FPT university (class of 2024).
 				
 			</BioSection>
@@ -108,28 +97,17 @@ Currently, I&apos;m putting my robot passion to the test as a DL&Robotics Intern
 
 			<BioSection>
 				<BioYear>2022</BioYear>
-				Researcher,{' '}
+				Undergrad Researcher,{' '}
 				<Link href = "https://www.facebook.com/fptunilab">
 					FPT SAP Laboratory (Computer Vision).
 					
 				</Link>
 			</BioSection>
 
-			<BioSection>
-				<BioYear>2022</BioYear>
-				Moderator,{' '}
-				<Link href = "https://vnoi.info/">
-					Viet Nam Olympiad in Informatics Community.
-					
-				</Link>
-			</BioSection>
 
 			<BioSection>
-				<BioYear>2023</BioYear>
-				Machine Learning Engineer Intern, {' '}
-				<Link href = "https://finpros.vn/">
-					Finpros
-				</Link>
+				<BioYear>2023 - 2023</BioYear>
+				Machine Learning Engineer Intern, Finpros
 			</BioSection>
 
 			<BioSection>
@@ -138,6 +116,17 @@ Currently, I&apos;m putting my robot passion to the test as a DL&Robotics Intern
 				<Link href = "https://micromasters.mit.edu/ds/">
 					MIT Institute for Data, Systems and Society
 				</Link>
+			</BioSection>
+			
+			<BioSection>
+				<BioYear> 2024 </BioYear>
+				Undergrad Deep Learning Researcher
+			</BioSection>
+
+			<BioSection>
+
+				<BioYear> 2024 </BioYear>
+				Deep Learning & Robotics Engineer Intern, Viettel Aerospace Institute
 			</BioSection>
 
 		</Section>
@@ -149,24 +138,14 @@ Currently, I&apos;m putting my robot passion to the test as a DL&Robotics Intern
 			</Heading>
 			<List>
 				<ListItem>
-					- Using Reinforcement Learning to train AI model to play video games
-				
+					- RL in Robust Decision Making 	
 				</ListItem>
 
 				<ListItem>
-					- Graph Neural Network applications in Fintech
+					- Modeling complex relationships (especially in Recommender Systems) using Graph Neural Net.
 	
 				</ListItem>
 
-				<ListItem>
-					- Using Deep Learning to improve performance of low computing powered in robotics
-
-				</ListItem>
-
-				<ListItem>
-					- Algorithms optimization
-					
-				</ListItem>
 			</List>
 		</Section>
 
@@ -175,19 +154,14 @@ Currently, I&apos;m putting my robot passion to the test as a DL&Robotics Intern
 				My hobbies
 			</Heading>
 			<Paragraph>
-				Plastic modeling, Photographing, Coding, Reading, Bike riding, and I do love cat a lot.
+				Photography, Cooking, Crafting, Reading, Bike riding, and I do love cat a lot.
 			</Paragraph>
 		</Section>
 		<Section delay = {0.3}>
 			<Heading as = "h3" variant = "section-title">
-				On the Internet
+				Reach me on the Internet via:
 			</Heading>
 			<List>
-				<ListItem>
-					<Link href = "https://discord.com/invite/yU5tcTjG" target = "_blank">
-						<Button variant="ghost" colorScheme="teal" leftIcon = {<Icon as = {IoCodeSlashSharp}/>}>From VNOI with ❤️</Button>
-					</Link>
-				</ListItem>
 				<ListItem>
 					<Link href = "https://www.codewars.com/users/lehoangan2906" target = "_blank">
 						<Button variant="ghost" colorScheme="teal" leftIcon = {<Icon as = {SiCodewars}/>}>@lehoangan2906</Button>
@@ -205,7 +179,7 @@ Currently, I&apos;m putting my robot passion to the test as a DL&Robotics Intern
 				</ListItem>
 				<ListItem>
 					<Link href = "https://github.com/lehoangan2906" target = "_blank">
-						<Button variant = "ghost" colorScheme = "teal" leftIcon = {<Icon as = {IoLogoGithub}/>}>@darkksilver</Button>
+						<Button variant = "ghost" colorScheme = "teal" leftIcon = {<Icon as = {IoLogoGithub}/>}>@lehoangan2906</Button>
 					</Link>
 				</ListItem>
 			</List>
