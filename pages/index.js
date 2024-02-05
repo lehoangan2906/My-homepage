@@ -14,7 +14,7 @@ const Page = () => {
 	   <Layout> 
       	<Container>
       	<Box borderRadius = "lg" bg = {useColorModeValue('whiteAlpha.500', 'whiteAlpha.200')} p = {3}mb = {6} align = "center">
-	   		Ciao, I&apos;m Edward Hoang 😊
+	   		Hi there, I&apos;m Edward Hoang 🤚😊
 		</Box> 
 
 		<Box display = {{md: 'flex'}}>
@@ -22,7 +22,7 @@ const Page = () => {
 				<Heading as = "h2" variant = "page-title">
 					Edward (An Le) Hoang
 				</Heading>
-					<p>Someone who loves tech ^^ </p>
+					<p>Someone who obssesed with everything hi-tech ^^ </p>
 			</Box>
 			<Box flexShrink ={0} mt = {{base: 4, md: 0}} ml = {{md: 6}} align = "center">
 				<Image borderColor = "whiteAlpha.800" 
@@ -31,7 +31,7 @@ const Page = () => {
 				maxWidth = "100px" 
 				display = "inline-block" 
 				borderRadius = "full" 
-				src = "/images/works/313399247_838445017471755_6919188797051574394_n.jpg" 
+				src = "/images/works/IMG_3422.jpeg" 
 				alt = "profile image"
 				/>
 			</Box>
@@ -80,11 +80,6 @@ Currently, I&apos;m putting my robot passion to the test as a DL&Robotics Intern
 				
 			</BioSection>
 
-			<BioSection>
-				<BioYear>2022</BioYear>
-				Contestant, ACM-ICPC Vietnam National Contest 2021.
-
-			</BioSection>
 
 			<BioSection>
 				<BioYear>2022</BioYear>
@@ -139,6 +134,10 @@ Currently, I&apos;m putting my robot passion to the test as a DL&Robotics Intern
 			<List>
 				<ListItem>
 					- RL in Robust Decision Making 	
+				</ListItem>
+				
+				<ListItem>
+					- Immitation Learning
 				</ListItem>
 
 				<ListItem>
