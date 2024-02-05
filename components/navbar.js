@@ -70,12 +70,14 @@ const Navbar = props => {
 			flexGrow={1}
 			mt={{ base: 4, nmd: 0 }}
 		  >
+			/*
 			<LinkItem href="/works" path={path}>
 			  Works
 			</LinkItem>
 			<LinkItem href="/posts" path={path}>
 			  Posts
 			</LinkItem>
+			*/
 		</Stack>
 
 		<Box flex={1} align="right">
@@ -93,12 +95,15 @@ const Navbar = props => {
                 <NextLink href="/" passHref>
                   <MenuItem as={Link}>About</MenuItem>
                 </NextLink>
-                <NextLink href="/works" passHref>
+                
+				/*
+				<NextLink href="/works" passHref>
                   <MenuItem as={Link}>Works</MenuItem>
                 </NextLink>
                 <NextLink href="/posts" passHref>
                   <MenuItem as={Link}>Posts</MenuItem>
                 </NextLink>
+				*/
                 <MenuItem
                   as={Link}
                   href="https://github.com/lehoangan2906/My-homepage"
