@@ -19,9 +19,12 @@ export default function SocialLinks({ links }) {
     <ul className="social-links">
       {links.map(link => {
         const Icon = icons[link.icon]
+        const newTab = link.href.startsWith('http')
+          ? { target: '_blank', rel: 'noreferrer' }
+          : {}
         return (
           <li key={link.href}>
-            <a href={link.href} target="_blank" rel="noreferrer">
+            <a href={link.href} {...newTab}>
               <Icon aria-hidden="true" />
               {link.label}
             </a>

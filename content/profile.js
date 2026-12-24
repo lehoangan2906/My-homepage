@@ -2,7 +2,7 @@ export const profile = {
   name: 'An Le Hoang',
   title: 'AI Engineer, VinMotion',
   location: 'Hanoi, Vietnam',
-  photo: '/images/profile.jpeg',
+  photo: '/images/profile.png',
   summary: [
     'I am an AI engineer at VinMotion, where I work on reinforcement learning for humanoid robots. My recent work covers perceptive locomotion (training full-size and small humanoids to climb stairs from onboard depth), its transfer from simulation to hardware, and behavior foundation models for whole-body control.',
     'I am seeking a PhD position in robot learning.'
@@ -61,6 +61,11 @@ export const profile = {
     }
   ],
   links: [
+    {
+      label: 'Email',
+      href: 'mailto:anlehoang2906@gmail.com',
+      icon: 'email'
+    },
     {
       label: 'GitHub',
       href: 'https://github.com/lehoangan2906',
