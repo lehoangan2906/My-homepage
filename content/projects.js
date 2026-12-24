@@ -5,57 +5,47 @@ export const featuredProjects = [
     period: 'Sep – Dec 2026',
     summary:
       'A three-stage teacher–student pipeline that lets a 27-DoF humanoid climb pyramid stairs and real stairwells using only its torso depth camera.',
+    role: 'I designed and trained the policies, built the evaluation tools and ran the hardware tests. The robot, its controller and some training components came from teammates.',
+    figure: {
+      steps: [
+        {
+          label: 'Teacher',
+          detail: 'Privileged height scan, motion-prior style reward'
+        },
+        { label: 'Student', detail: 'Distilled from the teacher' },
+        { label: 'Depth student', detail: 'Learned height-map reconstructor' },
+        { label: 'Robot', detail: 'Onboard depth, C++ controller' }
+      ],
+      caption: 'Three-stage training, deployed as a single exported network.'
+    },
     sections: [
       {
         heading: 'Problem',
         items: [
-          'Climb and descend real stairs (open pyramids, then stairwells with landings, railings, walls and people) from onboard depth and proprioception alone, with a natural gait.',
-          'Stair edges matter most for foot placement, and that is exactly where real depth is worst: holes, mixed pixels, blur and a fixed per-camera distortion.'
+          'Climb pyramid stairs and real stairwells (landings, railings, people) using only onboard depth and proprioception. Stair edges matter most, and that is where real depth is worst: holes, blur and a fixed per-camera distortion.'
         ]
       },
       {
         heading: 'What I built',
         items: [
-          'A teacher–student pipeline following the SOLO recipe: a teacher with a privileged height scan and an AMP style reward, a distilled student, and a depth student with a learned height-map reconstructor, exported as one network for the onboard controller.',
-          'A mirror-equivariant student: reflection symmetry built into every layer (linear, convolution, attention, LSTM), so the student cannot learn a one-sided lean. The exported network keeps the same interface, so deployment needed no changes.',
-          'The parallel-linkage ankle model: linkage in MuJoCo, ankle inverse kinematics, retargeted motion clips and the matching ankle mode on the deployment side.',
-          'Stairwell environments: railings, landings with walk-and-turn commands, and wall and pedestrian obstacles with a "stop calmly, never back away" behavior.',
-          'Evaluation tools that measure the same gait metrics on the same stair in the training simulator, in Python sim-to-sim and in the C++ controller running in MuJoCo, plus replay tools for robot logs.'
+          'The pipeline above, following the SOLO recipe, trained with PPO and an adversarial motion prior in mjlab.',
+          'A mirror-equivariant student: reflection symmetry built into every layer, so it cannot learn a one-sided lean.',
+          'A parallel-linkage ankle model, stairwell environments with obstacles, and tools that compare gait across training, sim-to-sim and the real controller.'
         ]
       },
       {
-        heading: 'Key decisions',
+        heading: 'Outcome',
         items: [
-          'Symmetry built into the architecture instead of symmetry losses: the teacher was symmetric, but the student learned a lean that changed from checkpoint to checkpoint.',
-          'Checkpoints are judged in sim-to-sim and on video, never from training curves. A crossing on hardware counts only if it is clean.',
-          'Heavy randomization only during fine-tuning; it hurt learning from scratch.'
-        ]
-      },
-      {
-        heading: 'Training and sim-to-real setup',
-        items: [
-          'GPU-parallel PPO with an adversarial motion prior in mjlab (MuJoCo Warp), on procedurally generated stairs, gaps and stairwells with a curriculum.',
-          'Randomized mass, center of mass, friction, motor offsets, strength and delay, linkage stiffness, camera pose and intrinsics; depth holes, blur, distortion, dropped frames and latency.',
-          'Validation chain: training simulator → MuJoCo sim-to-sim with the real C++ controller and rendered noisy depth → hardware.'
-        ]
-      },
-      {
-        heading: 'Outcome on the real robot',
-        items: [
-          'On pyramid stairs, a depth student walked long hardware sessions of repeated climbs and descents without falling.',
-          'In a real stairwell, a later student climbed several flights in a row, landings included, without help. Descending stairwells is still open: it rushes and places its feet poorly.'
+          'On pyramid stairs, a depth student completed long hardware sessions of repeated climbs and descents without falling. In a real stairwell, a later student climbed several flights in a row; descending stairwells is still open.'
         ]
       },
       {
         heading: 'What I learned',
         items: [
-          'Matching the noise model is not enough: a student trained on robot-like blurred depth edges did worse on hardware.',
-          'Instrument before hypothesizing: log real observations and actions, compare them with training, and reproduce the effect in simulation before changing training.'
+          'Judge policies in sim-to-sim and on video, not from training curves. Matching a depth-noise model alone does not close the perception gap.'
         ]
       }
     ],
-    teamNote:
-      'Built within a robotics team. The robot, its C++ controller and some training components (a height-map reconstructor variant, a randomization set, the stairwell terrain) came from teammates; I integrated and extended them.',
     references: [
       {
         label: 'SOLO (arXiv 2608.26583)',
@@ -73,38 +63,50 @@ export const featuredProjects = [
     title: 'Putting the real robot into the training loop',
     period: '2026',
     summary:
-      "Measuring a humanoid's estimator, actuators and depth camera and modeling them in simulation, plus a recorder that found the cause of training collapses.",
+      "Measuring a humanoid's estimator, actuators and depth camera, modeling them in simulation, and finding the cause of training collapses.",
+    role: 'I built the estimator port, noise models, blow-up recorder and debugging tools. The camera comparison was a team report I contributed to.',
+    figure: {
+      steps: [
+        { label: 'Robot logs', detail: 'Estimator, motors, depth camera' },
+        {
+          label: 'Measured effects',
+          detail: 'Lag and bias, command delay, fixed depth error'
+        },
+        {
+          label: 'Training simulator',
+          detail: 'Effects modeled and randomized'
+        },
+        { label: 'Verification', detail: 'Sim-to-sim, then hardware' }
+      ],
+      caption:
+        'Measure on the robot, model in simulation, verify before trusting.'
+    },
     sections: [
       {
         heading: 'Problem',
         items: [
-          'Policies that look fine in simulation fail on hardware for reasons that are hard to see: an orientation estimator that lags and drifts with speed, motor commands that arrive late, depth error that is fixed per camera rather than random.',
-          'Generic observation noise is the usual fix, but enough of it to cover the estimator made the policy stop alternating its legs on stairs.'
+          'Policies that work in simulation fail on hardware for hard-to-see reasons: an orientation estimator that lags and drifts with speed, late motor commands, depth error that is fixed per camera. Generic noise large enough to cover the estimator made the policy stop alternating its legs on stairs.'
         ]
       },
       {
         heading: 'What I built',
         items: [
-          "A batched, stateful port of the robot's real onboard orientation estimator as a training observation, so the policy learns against the real lag and bias instead of generic noise.",
-          'Depth noise models fitted to real camera logs (fixed distortion, hole statistics, edge dropout, mount-angle offset), and the matching hole-aware depth preprocessing in the C++ controller.',
-          'A physics blow-up recorder with exact CPU replay. It traced training collapses to the stiff end of the ankle-linkage stiffness randomization and to reward terms whose state was never reset between episodes. Both are fixed.',
-          'Reproduce-in-simulation debugging of hardware failures: a sideways hop seen on the robot appeared in simulation only with extra motor-command delay, which then went into training as delay randomization.',
-          "Traced recurring depth-stream stalls on the robot to the camera computer's own capture pipeline, using timestamps from both ends of the link.",
-          'Part of a camera comparison (stereo vs. active-infrared depth) for stair perception.'
+          "A batched port of the robot's real orientation estimator into training, so the policy learns against its real lag and bias.",
+          'Depth noise models fitted to real camera logs, with matching preprocessing in the C++ controller.',
+          'A physics blow-up recorder with exact replay. It traced training collapses to stiff ankle-linkage randomization and to reward terms that were never reset; both are fixed.',
+          'Reproduce-in-simulation debugging: a hop seen on the robot appeared only with extra motor delay, which then went into training.'
         ]
       },
       {
         heading: 'Outcome',
         items: [
-          'Training against the real estimator removed falls in sim-to-sim tests that used the real estimator, but brought a new lateral drift I have not explained yet.',
-          'The collapse fixes are part of the training code used for the stair policies.'
+          'Training against the real estimator removed falls in sim-to-sim, but introduced a lateral drift that is still unexplained.'
         ]
       },
       {
         heading: 'What I learned',
         items: [
-          'Collapses that looked like RL instability came from the simulator setup: physics and reward bookkeeping.',
-          'Model the specific sensor, estimator and actuator; generic randomization cannot stand in for them.'
+          'Several apparent RL instabilities were simulator bookkeeping. Model the specific sensor, estimator and actuator; generic randomization cannot replace them.'
         ]
       }
     ]
@@ -115,38 +117,47 @@ export const featuredProjects = [
     period: 'Jan – Aug 2026',
     summary:
       'Adversarial-motion-prior parkour policies for a 23-DoF small humanoid and two full-size robot revisions, and the training lessons that made them deployable.',
+    role: 'I built and trained the pipelines for both robots and ported them to mjlab.',
+    figure: {
+      steps: [
+        {
+          label: 'Motion capture',
+          detail: 'Human clips, retargeted to the robot'
+        },
+        {
+          label: 'Scratch training',
+          detail: 'Easy terrain, motion-prior reward'
+        },
+        {
+          label: 'Fine-tuning',
+          detail: 'Deployment terrain, stronger randomization'
+        },
+        { label: 'Sim-to-sim', detail: 'Real C++ controller, rendered depth' }
+      ],
+      caption:
+        'Two-stage training: the fine-tune removed a drift that no training metric showed.'
+    },
     sections: [
       {
         heading: 'Problem',
         items: [
-          'Train depth-based policies for stairs, gaps and boxes that keep a natural, alternating gait taken from human motion capture.',
-          'Gait quality does not show up in training metrics: two policies with the same reward curves can behave completely differently.'
+          'Train depth-based policies for stairs, gaps and boxes that keep a natural, alternating gait taken from human motion capture.'
         ]
       },
       {
         heading: 'What I built',
         items: [
-          'Training pipelines in Isaac Lab (InstinctLab) for the small and full-size robots: motion data from retargeted human motion capture, a depth camera with frame dropout and delay, self-collision and foot-placement costs.',
-          'A port of the pipeline to mjlab, auditing every reward, terrain and optimizer setting against the original from-scratch run.',
-          'Sim-to-sim through the real C++ controller in MuJoCo with rendered noisy depth.',
-          'Ports of both robots into a perceptive motion-tracking codebase (mjlab backend).'
-        ]
-      },
-      {
-        heading: 'Key decisions',
-        items: [
-          'Two-stage training is mandatory. From-scratch policies were stable but jerky, with a steady lateral drift; fine-tuning across a terrain shift (easy treads first, then the deployment treads) removed it.',
-          'Clip the gradient norm instead of skipping updates on gradient spikes: skipping froze the value function for good.',
-          'Move to mjlab so the training physics matches the deployment-side MuJoCo simulator and avoids the noise-for-estimator trade-off.',
-          'When porting, copy the exact recipe of the from-scratch run, not the latest fine-tune settings.'
+          'Training pipelines in Isaac Lab (InstinctLab) with an adversarial motion prior, depth with frame dropout and delay, and foot-placement costs.',
+          'A port to mjlab, so training physics matches the deployment-side MuJoCo simulator, with every setting audited against the original run.',
+          'Sim-to-sim through the real C++ controller with rendered noisy depth.'
         ]
       },
       {
         heading: 'What I learned',
         items: [
-          'Leading with the same foot on stairs locks in early in training and gets worse with more training. The fix is in the data or a restart, not more iterations.',
-          'Reward shaping for softer footstrikes did nothing.',
-          'Gait keeps improving long after the training curves flatten.'
+          'Two-stage training is necessary: from-scratch policies were stable but jerky and drifted sideways until fine-tuned across a terrain shift.',
+          'Clip gradient spikes instead of skipping updates; skipping froze the value function.',
+          'A same-foot-first stair gait locks in early and worsens with more training; the fix is better data or a restart.'
         ]
       }
     ],
@@ -164,44 +175,44 @@ export const featuredProjects = [
     period: 'Aug – Sep 2026',
     summary:
       'Diagnosing why a learned velocity-to-skill encoder failed to steer a forward–backward whole-body model, and fixing the deployment pipeline for walking in sim-to-sim.',
+    role: 'I did the diagnosis, evaluation tools and deployment fixes. The command encoder, recovery training and data mixing were built by my team on top of the open-source UFO framework.',
+    figure: {
+      steps: [
+        { label: 'Velocity command', detail: 'Forward, sideways, turning' },
+        { label: 'Command encoder', detail: 'Learned mapping' },
+        { label: 'Skill code', detail: 'Latent z' },
+        { label: 'Whole-body policy', detail: 'Behavior foundation model' }
+      ],
+      caption:
+        'Goal: replace a fixed table of skill codes with a learned encoder.'
+    },
     sections: [
       {
         heading: 'Problem',
         items: [
-          'A whole-body behavior foundation model in the FB-CPR / BFM-Zero line is steered by a latent skill code. Deployment used a fixed table of codes, one per velocity bin.',
-          'The goal was continuous velocity control: map forward, sideways and turning speed to a code with a learned encoder and drop the table.'
+          'A behavior foundation model in the FB-CPR / BFM-Zero line is steered by a latent skill code. Deployment used a fixed table of codes, one per velocity bin; the goal was continuous velocity control.'
         ]
       },
       {
         heading: 'What I built',
         items: [
-          'Evaluation tools that drive the policy with a held code and measure the velocity it actually reaches, plus a control experiment that feeds codes taken straight from real motion clips.',
-          'Several training designs for the command encoder (forced injection, frozen anchor, live re-embedded anchor).',
-          'Found two deployment bugs behind a collapse in sim-to-sim: a wrong observation-history layout and observations normalized twice in the exported model.',
-          'Controller features: selectable code source (encoder or table), direct entry into whole-body control, closed-loop speed trim.'
+          'Tools that drive the policy with a held code and measure the velocity it reaches, plus a control experiment using codes taken straight from real motion clips.',
+          'Several encoder training designs, and fixes for two deployment bugs: a wrong observation-history layout and double normalization in the exported model.'
         ]
       },
       {
         heading: 'Key finding',
         items: [
-          'Codes from a single frame never drive the policy, even when taken from real clips; only codes averaged over many frames produce sustained walking. The encoder was trained toward the wrong target, so no amount of tuning could have fixed it.'
+          'Single-frame codes never drive the policy, even from real clips; only codes averaged over many frames do. The encoder was trained toward the wrong target.'
         ]
       },
       {
         heading: 'Outcome',
         items: [
-          'With table codes, the model stands, walks forward and backward and turns correctly in C++ sim-to-sim. Continuous velocity control is still open.'
-        ]
-      },
-      {
-        heading: 'What I learned',
-        items: [
-          'Design a control experiment that separates a bad target from a bad optimizer before tuning either.'
+          'With table codes, the model stands, walks and turns in C++ sim-to-sim. Continuous velocity control is still open.'
         ]
       }
     ],
-    teamNote:
-      'The command-encoder mechanism, recovery training and data mixing were built by my team on top of the open-source UFO framework; my part is listed above.',
     references: [
       { label: 'BFM-Zero', href: 'https://github.com/LeCAR-Lab/BFM-Zero' },
       { label: 'UFO', href: 'https://github.com/Roboparty/UFO' },
@@ -217,42 +228,41 @@ export const featuredProjects = [
     period: 'Oct – Nov 2026 · simulation',
     summary:
       'Extending a whole-body behavior foundation model to stairs with perception, using gait metrics that exposed hopping hidden by step-count metrics.',
+    role: 'I built the data pipeline, training changes and evaluation tools, and ran the experiments.',
+    figure: {
+      steps: [
+        { label: 'LaFAN1', detail: 'Human motion capture' },
+        { label: 'Robot clips', detail: 'Retargeted and floor-aligned' },
+        { label: 'BFM training', detail: 'Imitation and terrain curriculum' },
+        { label: 'Evaluation', detail: 'Tracking and gait statistics' }
+      ],
+      caption:
+        'Gait statistics, not step counts, decided which runs were working.'
+    },
     sections: [
       {
         heading: 'Problem',
         items: [
-          'Extend a behavior foundation model to rough terrain and stairs with perception, following P-BFM and a TD-JEPA-style objective, on a full-size humanoid.',
-          'Imitation of human motion, task drive and terrain all compete, and runs take hundreds of millions of steps on shared GPUs.'
+          'Extend a behavior foundation model to stairs with perception, following P-BFM and a TD-JEPA-style objective, on a full-size humanoid. Imitation, task drive and terrain compete, and runs take hundreds of millions of steps.'
         ]
       },
       {
         heading: 'What I built',
         items: [
-          'A LaFAN1 retargeting and data pipeline for the robot (mirroring, floor alignment, stair clips used only by the discriminator).',
-          'The training differences from the public P-BFM code, ported into our framework, plus a terrain curriculum and evaluations for stairs and fall recovery.',
-          'A gait-statistics tool (flight phase, cadence, stride) computed from recorded rollouts.',
-          'A read-only audit comparing our pipeline with the official P-BFM code; experiments on an H100 Slurm cluster.'
+          'A LaFAN1 retargeting pipeline, the training changes from the public P-BFM code, and stair and recovery evaluations.',
+          'A gait-statistics tool (flight phase, cadence, stride) and an audit of our pipeline against the official code, with experiments on an H100 cluster.'
         ]
       },
       {
         heading: 'Key findings',
         items: [
-          'Pushing harder on the task made the robot climb more steps, but the gait tool showed it was hopping, and the hopping spread to flat ground.',
-          'The audit found the root cause: the imitation core had never converged. It also found a flat-terrain warm-up that silently switched off after any warm start.',
-          'I switched to the plain public recipe with one long run and go/no-go checks on motion tracking and gait statistics.'
+          'Stronger task rewards made the robot climb more steps, but by hopping. The audit showed the imitation core had never converged and found a warm-up that silently switched off.'
         ]
       },
       {
         heading: 'Outcome',
         items: [
-          'The long run passed its first tracking check and had the best gait of any run so far, though still short of the motion-capture gait. It is paused while the GPUs are used by other teams.'
-        ]
-      },
-      {
-        heading: 'What I learned',
-        items: [
-          'Add behavior metrics before tuning rewards.',
-          'When results lag a public method, audit the differences against the reference code before inventing fixes.'
+          'A long run on the plain public recipe gave the best gait so far, though still short of the motion-capture gait. It is paused while the GPUs serve other teams.'
         ]
       }
     ],

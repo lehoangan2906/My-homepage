@@ -3,6 +3,10 @@ export const profile = {
   title: 'AI Engineer, VinMotion',
   location: 'Hanoi, Vietnam',
   photo: '/images/profile.png',
+  siteUrl: 'https://lehoangan.vercel.app',
+  previewImage: '/preview.png',
+  description:
+    'AI engineer at VinMotion working on reinforcement learning for humanoid robots.',
   summary: [
     'I am an AI engineer at VinMotion, where I work on reinforcement learning for humanoid robots. My recent work covers perceptive locomotion (training full-size and small humanoids to climb stairs from onboard depth), its transfer from simulation to hardware, and behavior foundation models for whole-body control.',
     'I am seeking a PhD position in robot learning.'

@@ -1,9 +1,11 @@
 import Link from 'next/link'
 import Section from '../../../components/Section'
+import PipelineFigure from '../../../components/PipelineFigure'
 import {
   featuredProjects,
   findFeaturedProject
 } from '../../../content/projects'
+import { profile } from '../../../content/profile'
 
 export const dynamicParams = false
 
@@ -14,7 +16,17 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { slug } = await params
   const project = findFeaturedProject(slug)
-  return { title: project.title, description: project.summary }
+  return {
+    title: project.title,
+    description: project.summary,
+    openGraph: {
+      title: project.title,
+      description: project.summary,
+      url: `/projects/${slug}`,
+      siteName: profile.name,
+      images: [profile.previewImage]
+    }
+  }
 }
 
 export default async function ProjectPage({ params }) {
@@ -29,6 +41,10 @@ export default async function ProjectPage({ params }) {
       <h1 className="page-title">{project.title}</h1>
       <p className="muted">{project.period}</p>
       <p className="lead">{project.summary}</p>
+      <p className="role">
+        <strong>My role.</strong> {project.role}
+      </p>
+      <PipelineFigure figure={project.figure} />
 
       {project.sections.map(section => (
         <Section key={section.heading} title={section.heading}>
@@ -40,7 +56,6 @@ export default async function ProjectPage({ params }) {
         </Section>
       ))}
 
-      {project.teamNote && <p className="team-note">{project.teamNote}</p>}
       {project.references && <References references={project.references} />}
     </article>
   )
