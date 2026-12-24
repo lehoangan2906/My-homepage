@@ -11,6 +11,9 @@
   },
   "author": "Lê Hoàng An",
   "license": "MIT",
+  "engines": {
+    "node": ">=20.9"
+  },
   "dependencies": {
     "next": "^16.5.3",
     "react": "^19.3.1",
