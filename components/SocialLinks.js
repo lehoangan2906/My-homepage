@@ -21,14 +21,9 @@ export default function SocialLinks({ links }) {
         const Icon = icons[link.icon]
         return (
           <li key={link.href}>
-            <a
-              className="social-link"
-              href={link.href}
-              target="_blank"
-              rel="noreferrer"
-            >
+            <a href={link.href} target="_blank" rel="noreferrer">
               <Icon aria-hidden="true" />
-              {link.handle ?? link.label}
+              {link.label}
             </a>
           </li>
         )

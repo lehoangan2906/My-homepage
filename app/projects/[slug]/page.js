@@ -23,20 +23,15 @@ export default async function ProjectPage({ params }) {
 
   return (
     <article>
-      <p className="breadcrumb fade-in">
-        <Link href="/projects">Projects</Link> <span aria-hidden="true">›</span>{' '}
-        {project.period}
+      <p className="back-link">
+        <Link href="/#projects">← All projects</Link>
       </p>
-      <h1 className="page-title fade-in">{project.title}</h1>
-      <p className="lead fade-in">{project.summary}</p>
-      <TagList tags={project.tags} />
+      <h1 className="page-title">{project.title}</h1>
+      <p className="muted">{project.period}</p>
+      <p className="lead">{project.summary}</p>
 
-      {project.sections.map((section, index) => (
-        <Section
-          key={section.heading}
-          title={section.heading}
-          delay={0.05 * (index + 1)}
-        >
+      {project.sections.map(section => (
+        <Section key={section.heading} title={section.heading}>
           <ul className="bullet-list">
             {section.items.map(item => (
               <li key={item}>{item}</li>
@@ -51,21 +46,9 @@ export default async function ProjectPage({ params }) {
   )
 }
 
-function TagList({ tags }) {
-  return (
-    <ul className="tags fade-in">
-      {tags.map(tag => (
-        <li key={tag} className="tag">
-          {tag}
-        </li>
-      ))}
-    </ul>
-  )
-}
-
 function References({ references }) {
   return (
-    <Section title="Related public work" delay={0.4}>
+    <Section title="Related work">
       <ul className="bullet-list">
         {references.map(reference => (
           <li key={reference.href}>

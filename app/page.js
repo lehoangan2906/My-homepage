@@ -1,7 +1,6 @@
 import Link from 'next/link'
 import Section from '../components/Section'
-import Timeline from '../components/Timeline'
-import ProjectCard from '../components/ProjectCard'
+import EntryList from '../components/EntryList'
 import SocialLinks from '../components/SocialLinks'
 import { profile } from '../content/profile'
 import { featuredProjects } from '../content/projects'
@@ -9,28 +8,24 @@ import { featuredProjects } from '../content/projects'
 export default function HomePage() {
   return (
     <>
-      <p className="greeting fade-in">{profile.greeting}</p>
-
-      <header className="hero fade-in">
-        <div>
-          <h1 className="page-title">
-            {profile.name}{' '}
-            <span className="nickname">({profile.nickname})</span>
-          </h1>
-          <p className="headline">{profile.headline}</p>
-        </div>
+      <header className="profile-header">
         <img className="profile-photo" src={profile.photo} alt={profile.name} />
+        <div>
+          <h1 className="profile-name">{profile.name}</h1>
+          <p className="profile-title">
+            {profile.title} · {profile.location}
+          </p>
+          <SocialLinks links={profile.links} />
+        </div>
       </header>
 
-      <Section title="About" delay={0.1}>
-        {profile.about.map(paragraph => (
-          <p key={paragraph} className="paragraph">
-            {paragraph}
-          </p>
+      <Section title="About">
+        {profile.summary.map(paragraph => (
+          <p key={paragraph}>{paragraph}</p>
         ))}
       </Section>
 
-      <Section title="Research interests" delay={0.15}>
+      <Section title="Research interests">
         <ul className="bullet-list">
           {profile.interests.map(interest => (
             <li key={interest}>{interest}</li>
@@ -38,27 +33,29 @@ export default function HomePage() {
         </ul>
       </Section>
 
-      <Section title="Recent projects" delay={0.2}>
-        <div className="card-grid">
-          {featuredProjects.slice(0, 4).map(project => (
-            <ProjectCard key={project.slug} project={project} />
+      <Section title="Projects" id="projects">
+        <ul className="project-list">
+          {featuredProjects.map(project => (
+            <li key={project.slug}>
+              <Link
+                href={`/projects/${project.slug}`}
+                className="project-title"
+              >
+                {project.title}
+              </Link>
+              <span className="muted"> · {project.period}</span>
+              <p className="muted">{project.summary}</p>
+            </li>
           ))}
-        </div>
-        <p className="more-link">
-          <Link href="/projects">All projects →</Link>
-        </p>
+        </ul>
       </Section>
 
-      <Section title="Bio" delay={0.25}>
-        <Timeline entries={profile.timeline} />
+      <Section title="Experience">
+        <EntryList entries={profile.experience} />
       </Section>
 
-      <Section title="Outside the lab" delay={0.3}>
-        <p className="paragraph">{profile.hobbies}</p>
-      </Section>
-
-      <Section title="Find me online" delay={0.3}>
-        <SocialLinks links={profile.links} />
+      <Section title="Education">
+        <EntryList entries={profile.education} />
       </Section>
     </>
   )

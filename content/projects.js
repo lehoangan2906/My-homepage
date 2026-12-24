@@ -5,12 +5,6 @@ export const featuredProjects = [
     period: 'Sep – Dec 2026',
     summary:
       'A three-stage teacher–student pipeline that lets a 27-DoF humanoid climb pyramid stairs and real stairwells using only its torso depth camera.',
-    tags: [
-      'Reinforcement learning',
-      'Depth perception',
-      'Sim-to-real',
-      'Hardware'
-    ],
     sections: [
       {
         heading: 'Problem',
@@ -80,7 +74,6 @@ export const featuredProjects = [
     period: '2026',
     summary:
       "Measuring a humanoid's estimator, actuators and depth camera and modeling them in simulation, plus a recorder that found the cause of training collapses.",
-    tags: ['Sim-to-real', 'State estimation', 'Simulation', 'Debugging'],
     sections: [
       {
         heading: 'Problem',
@@ -122,7 +115,6 @@ export const featuredProjects = [
     period: 'Jan – Aug 2026',
     summary:
       'Adversarial-motion-prior parkour policies for a 23-DoF small humanoid and two full-size robot revisions, and the training lessons that made them deployable.',
-    tags: ['Reinforcement learning', 'Motion priors', 'Isaac Lab', 'mjlab'],
     sections: [
       {
         heading: 'Problem',
@@ -171,8 +163,7 @@ export const featuredProjects = [
     title: 'Driving a behavior foundation model with velocity commands',
     period: 'Aug – Sep 2026',
     summary:
-      'Why a learned velocity-to-skill encoder could not steer a forward–backward whole-body model, and the deployment fixes that got it walking in sim-to-sim.',
-    tags: ['Behavior foundation models', 'Unsupervised RL', 'Deployment'],
+      'Diagnosing why a learned velocity-to-skill encoder failed to steer a forward–backward whole-body model, and fixing the deployment pipeline for walking in sim-to-sim.',
     sections: [
       {
         heading: 'Problem',
@@ -225,8 +216,7 @@ export const featuredProjects = [
     title: 'A perceptive behavior foundation model for stairs',
     period: 'Oct – Nov 2026 · simulation',
     summary:
-      'Extending a whole-body behavior foundation model to stairs with perception, and a gait tool that showed "climbing more steps" really meant hopping.',
-    tags: ['Behavior foundation models', 'Perception', 'Large-scale training'],
+      'Extending a whole-body behavior foundation model to stairs with perception, using gait metrics that exposed hopping hidden by step-count metrics.',
     sections: [
       {
         heading: 'Problem',
@@ -280,63 +270,6 @@ export const featuredProjects = [
         href: 'https://github.com/ubisoft/ubisoft-laforge-animation-dataset'
       }
     ]
-  }
-]
-
-export const otherWork = [
-  {
-    title: 'English translation of Robotics_Notebooks',
-    text: 'Translated the 32 learning roadmaps of an open Chinese robotics-learning wiki into English, with a script that keeps cross-links valid across both languages.',
-    href: 'https://github.com/ImChong/Robotics_Notebooks'
-  }
-]
-
-export const earlierProjects = [
-  {
-    title: 'Robot navigation with deep reinforcement learning',
-    text: 'Research on letting a robot navigate autonomously while avoiding static and moving obstacles, with deep RL and ROS (Viettel Aerospace Institute, 2024).'
-  },
-  {
-    title: 'Super Mario Bros with reinforcement learning',
-    image: '/images/earlier/mario.jpg',
-    text: 'A PPO agent that learns to play Super Mario Bros (PyTorch, OpenAI Gym, gym-super-mario-bros).'
-  },
-  {
-    title: 'Multi-objective RL for recommender systems',
-    image: '/images/earlier/recommender.png',
-    text: 'Literature study on finding multi-objective optimal recommendations with reinforcement learning.'
-  },
-  {
-    title: 'Personal fitness assistant',
-    image: '/images/earlier/fitness.png',
-    text: 'Detects and corrects workout poses in real time with MediaPipe Pose and an LSTM.'
-  },
-  {
-    title: 'Gemstone identification',
-    image: '/images/earlier/gemstone.jpg',
-    text: 'A lab project contracted by a company: real-time gemstone recognition in a mobile app. I led data collection (web crawlers, cleaning, labeling) and fine-tuned ResNet and EfficientNet models.'
-  },
-  {
-    title: 'Text-to-image with Stable Diffusion',
-    image: '/images/earlier/stable-diffusion.png',
-    text: 'A desktop app that generates images from text with Stable Diffusion (PyTorch, Tkinter).',
-    href: 'https://bit.ly/Text-to-images-using-Stable-Diffusion'
-  },
-  {
-    title: 'Stock price trend prediction',
-    image: '/images/earlier/stock.png',
-    text: 'Combining machine learning with technical-analysis indicators to predict near-term market trends (Finpros).'
-  },
-  {
-    title: 'Image to hand drawing',
-    image: '/images/earlier/hand-drawing.png',
-    text: 'Turns photos into pencil-style drawings by detecting edges and shading with OpenCV.'
-  },
-  {
-    title: 'GUI calculator',
-    image: '/images/earlier/calculator.png',
-    text: 'A calculator with a graphical interface in Python.',
-    href: 'https://github.com/lehoangan2906/Playground/tree/main/calculator'
   }
 ]
 

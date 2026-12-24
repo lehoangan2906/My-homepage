@@ -17,6 +17,7 @@ npm run build      # static site in out/
 All text lives in two files; the pages only render it.
 
 - `content/profile.js`: name, introduction, research interests, bio timeline, links.
-- `content/projects.js`: featured projects (each gets its own page under `/projects/<slug>`) and earlier projects.
+- `content/profile.js` also holds experience and education.
+- `content/projects.js`: projects; each gets its own page under `/projects/<slug>`.
 
 Images go in `public/images/`.
