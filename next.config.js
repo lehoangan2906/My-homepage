@@ -1,3 +1,6 @@
+/** @type {import('next').NextConfig} */
 module.exports = {
-    reactStrictMode: true
+  reactStrictMode: true,
+  output: 'export',
+  images: { unoptimized: true }
 }
