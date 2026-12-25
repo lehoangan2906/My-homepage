@@ -1,10 +1,12 @@
+// Optional per project: video: { src: '/videos/stairs.mp4', caption: 'My depth policy on real stairs' }
+// (put the file in public/videos/).
 export const featuredProjects = [
   {
     slug: 'stair-locomotion',
     title: 'Stair climbing from onboard depth on a full-size humanoid',
     period: 'Sep – Dec 2026',
     summary:
-      'A three-stage teacher–student pipeline that lets a 27-DoF humanoid climb pyramid stairs and real stairwells using only its torso depth camera.',
+      'A three-stage teacher–student pipeline that lets a full-size humanoid climb pyramid stairs and real stairwells using only its torso depth camera.',
     role: 'I designed and trained the policies, built the evaluation tools and ran the hardware tests. The robot, its controller and some training components came from teammates.',
     figure: {
       steps: [
@@ -116,7 +118,7 @@ export const featuredProjects = [
     title: 'Depth-based AMP parkour for humanoids, from Isaac Lab to mjlab',
     period: 'Jan – Aug 2026',
     summary:
-      'Adversarial-motion-prior parkour policies for a 23-DoF small humanoid and two full-size robot revisions, and the training lessons that made them deployable.',
+      'Adversarial-motion-prior parkour policies for a small humanoid and a full-size humanoid, and the training lessons that made them deployable.',
     role: 'I built and trained the pipelines for both robots and ported them to mjlab.',
     figure: {
       steps: [

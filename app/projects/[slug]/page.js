@@ -45,6 +45,20 @@ export default async function ProjectPage({ params }) {
         <strong>My role.</strong> {project.role}
       </p>
       <PipelineFigure figure={project.figure} />
+      {project.video && (
+        <figure className="project-video">
+          <video
+            src={project.video.src}
+            controls
+            muted
+            playsInline
+            preload="metadata"
+          />
+          {project.video.caption && (
+            <figcaption className="muted">{project.video.caption}</figcaption>
+          )}
+        </figure>
+      )}
 
       {project.sections.map(section => (
         <Section key={section.heading} title={section.heading}>

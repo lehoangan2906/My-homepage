@@ -1,5 +1,5 @@
 export const profile = {
-  name: 'An Le Hoang',
+  name: 'An (Edward) Le Hoang',
   title: 'AI Engineer, VinMotion',
   location: 'Hanoi, Vietnam',
   photo: '/images/profile.png',
@@ -9,13 +9,18 @@ export const profile = {
     'AI engineer at VinMotion working on reinforcement learning for humanoid robots.',
   summary: [
     'I am an AI engineer at VinMotion, where I work on reinforcement learning for humanoid robots. My recent work covers perceptive locomotion (training full-size and small humanoids to climb stairs from onboard depth), its transfer from simulation to hardware, and behavior foundation models for whole-body control.',
-    'I am seeking a PhD position in robot learning.'
+    'I am looking for graduate research positions (MS or PhD) in robot learning, starting Fall 2027.'
   ],
   interests: [
     'Sim-to-real reinforcement learning for humanoid and legged robots',
     'Perception for locomotion: depth, height-map reconstruction, terrain-aware control',
     'Motion priors and behavior foundation models for whole-body control',
     'Modeling robot sensors, estimators and actuators inside training'
+  ],
+  openQuestions: [
+    'How can a humanoid learn a natural stair gait when human motion data on stairs is thin?',
+    'How can a policy perceive stair edges reliably when real depth is worst exactly there?',
+    'How can latent-skill models (behavior foundation models) be driven by continuous commands and perception?'
   ],
   experience: [
     {
@@ -80,5 +85,7 @@ export const profile = {
       href: 'https://www.linkedin.com/in/an-le-hoang/',
       icon: 'linkedin'
     }
+    // To show a CV link, put cv.pdf in public/ and uncomment:
+    // ,{ label: 'CV', href: '/cv.pdf', icon: 'cv' }
   ]
 }
