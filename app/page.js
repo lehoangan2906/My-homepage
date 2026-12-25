@@ -33,6 +33,16 @@ export default function HomePage() {
         </ul>
       </Section>
 
+      {profile.openQuestions && (
+        <Section title="Open questions I want to study">
+          <ul className="bullet-list">
+            {profile.openQuestions.map(question => (
+              <li key={question}>{question}</li>
+            ))}
+          </ul>
+        </Section>
+      )}
+
       <Section title="Projects" id="projects">
         <ul className="project-list">
           {featuredProjects.map(project => (

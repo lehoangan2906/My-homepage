@@ -287,3 +287,16 @@ main.container {
     transform: translateX(-50%);
   }
 }
+
+/* Project video (optional, set `video: { src, caption }` on a project) */
+.project-video {
+  margin: 1.5rem 0;
+}
+.project-video video {
+  width: 100%;
+  border-radius: 8px;
+}
+.project-video figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}
