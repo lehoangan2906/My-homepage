@@ -18,9 +18,10 @@ export const profile = {
     'Modeling robot sensors, estimators and actuators inside training'
   ],
   openQuestions: [
-    'How can a humanoid learn a natural stair gait when human motion data on stairs is thin?',
-    'How can a policy perceive stair edges reliably when real depth is worst exactly there?',
-    'How can latent-skill models (behavior foundation models) be driven by continuous commands and perception?'
+    'How can robots learn natural, versatile whole-body skills when demonstration data is limited or missing?',
+    'How can policies act reliably on imperfect real-world perception, where the gap to simulation is largest?',
+    'How can reusable skill models be steered by tasks, commands and perception, instead of hand-picked codes?',
+    "When should we model the real robot's sensors, estimators and actuators instead of randomizing blindly?"
   ],
   experience: [
     {
