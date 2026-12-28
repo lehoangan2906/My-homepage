@@ -111,8 +111,11 @@ export const profile = {
       label: 'LinkedIn',
       href: 'https://www.linkedin.com/in/an-le-hoang/',
       icon: 'linkedin'
+    },
+    {
+      label: 'CV',
+      href: '/cv.pdf',
+      icon: 'cv'
     }
-    // To show a CV link, put cv.pdf in public/ and uncomment:
-    // ,{ label: 'CV', href: '/cv.pdf', icon: 'cv' }
   ]
 }
