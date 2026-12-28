@@ -43,6 +43,37 @@ export default function HomePage() {
         </Section>
       )}
 
+      {profile.publications && (
+        <Section title="Publications" id="publications">
+          <ul className="publication-list">
+            {profile.publications.map(pub => (
+              <li key={pub.title}>
+                <p className="publication-title">{pub.title}</p>
+                <p className="muted">
+                  {pub.authors.map((author, i) => (
+                    <span key={author.name}>
+                      {author.me ? <strong>{author.name}</strong> : author.name}
+                      {author.equal ? '*' : ''}
+                      {i < pub.authors.length - 1 ? ', ' : ''}
+                    </span>
+                  ))}
+                </p>
+                <p className="muted">
+                  <em>{pub.venue}</em>
+                  {pub.note ? ` · ${pub.note}` : ''}
+                  {pub.links?.map(link => (
+                    <span key={link.href}>
+                      {' · '}
+                      <a href={link.href}>{link.label}</a>
+                    </span>
+                  ))}
+                </p>
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
+
       <Section title="Projects" id="projects">
         <ul className="project-list">
           {featuredProjects.map(project => (
