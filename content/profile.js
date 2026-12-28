@@ -23,6 +23,32 @@ export const profile = {
     'How can reusable skill models be steered by tasks, commands and perception, instead of hand-picked codes?',
     "When should we model the real robot's sensors, estimators and actuators instead of randomizing blindly?"
   ],
+  publications: [
+    {
+      title:
+        'X-BFM: A Behavioral Foundation Model for Extreme Humanoid Control via World-Model Conditioning and Decoupled Recovery Priors',
+      authors: [
+        { name: 'Dai Nhan Duong', equal: true },
+        { name: 'Quang Huy Dao', equal: true },
+        { name: 'Dang Khoa Vu' },
+        { name: 'Dinh Thuong Tran' },
+        { name: 'Minh Hieu Luong' },
+        { name: 'An Le Hoang', me: true },
+        { name: 'Hoang Vu Dao' },
+        { name: 'Pham Tuyen Le' },
+        { name: 'Van Truong Nguyen' },
+        { name: 'Trung Quan Nguyen' }
+      ],
+      venue: 'Under review at IEEE ICRA',
+      note: '*equal contribution',
+      links: [
+        {
+          label: 'Project page',
+          href: 'https://humanoid-research.github.io/x-bfm/'
+        }
+      ]
+    }
+  ],
   experience: [
     {
       period: 'Apr 2026 – present',
