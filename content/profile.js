@@ -8,7 +8,7 @@ export const profile = {
   description:
     'AI engineer at VinMotion working on reinforcement learning for humanoid robots.',
   summary: [
-    'I am an AI engineer at VinMotion, where I work on reinforcement learning for humanoid robots. My recent work covers perceptive locomotion (training full-size and small humanoids to climb stairs from onboard depth), its transfer from simulation to hardware, and behavior foundation models for whole-body control.',
+    'I am an AI engineer at VinMotion, where I work on reinforcement learning for humanoid robots. My recent work covers perceptive locomotion from onboard depth on full-size and small humanoids, its transfer from simulation to hardware, and behavior foundation models for whole-body control.',
     'I am looking for graduate research positions (MS or PhD) in robot learning, starting Fall 2027.'
   ],
   interests: [
