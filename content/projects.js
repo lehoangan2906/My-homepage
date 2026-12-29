@@ -2,11 +2,11 @@
 // (put the file in public/videos/).
 export const featuredProjects = [
   {
-    slug: 'stair-locomotion',
-    title: 'Stair climbing from onboard depth on a full-size humanoid',
+    slug: 'perceptive-locomotion',
+    title: 'Perceptive locomotion from onboard depth on a full-size humanoid',
     period: 'Sep – Dec 2026',
     summary:
-      'A three-stage teacher–student pipeline that lets a full-size humanoid climb pyramid stairs and real stairwells using only its torso depth camera.',
+      'A three-stage teacher–student pipeline that lets a full-size humanoid traverse challenging terrain using only its torso depth camera. Hardware results will be shared after public release.',
     role: 'I designed and trained the policies, built the evaluation tools and ran the hardware tests. The robot, its controller and some training components came from teammates.',
     figure: {
       steps: [
@@ -24,7 +24,7 @@ export const featuredProjects = [
       {
         heading: 'Problem',
         items: [
-          'Climb pyramid stairs and real stairwells (landings, railings, people) using only onboard depth and proprioception. Stair edges matter most, and that is where real depth is worst: holes, blur and a fixed per-camera distortion.'
+          'Traverse challenging terrain using only onboard depth and proprioception. Terrain edges matter most, and that is where real depth is worst: holes, blur and a fixed per-camera distortion.'
         ]
       },
       {
@@ -32,13 +32,14 @@ export const featuredProjects = [
         items: [
           'The pipeline above, following the SOLO recipe, trained with PPO and an adversarial motion prior in mjlab.',
           'A mirror-equivariant student: reflection symmetry built into every layer, so it cannot learn a one-sided lean.',
-          'A parallel-linkage ankle model, stairwell environments with obstacles, and tools that compare gait across training, sim-to-sim and the real controller.'
+          'A parallel-linkage ankle model, complex terrain environments with obstacles, and tools that compare gait across training, sim-to-sim and the real controller.'
         ]
       },
       {
         heading: 'Outcome',
         items: [
-          'On pyramid stairs, a depth student completed long hardware sessions of repeated climbs and descents without falling. In a real stairwell, a later student climbed several flights in a row; descending stairwells is still open.'
+          'Hardware results on our full-size humanoid will be added once the capability is publicly released.',
+          "Our team's MiniMotion stair climbing (video linked below) uses a training architecture closely related to this pipeline."
         ]
       },
       {
@@ -57,7 +58,11 @@ export const featuredProjects = [
         label: 'Adversarial Motion Priors (arXiv 2104.02180)',
         href: 'https://arxiv.org/abs/2104.02180'
       },
-      { label: 'mjlab', href: 'https://github.com/mujocolab/mjlab' }
+      { label: 'mjlab', href: 'https://github.com/mujocolab/mjlab' },
+      {
+        label: 'Team video: MiniMotion climbing stairs (not my policy)',
+        href: 'https://www.facebook.com/share/v/1JsBzt6x7V/'
+      }
     ]
   },
   {
@@ -87,7 +92,7 @@ export const featuredProjects = [
       {
         heading: 'Problem',
         items: [
-          'Policies that work in simulation fail on hardware for hard-to-see reasons: an orientation estimator that lags and drifts with speed, late motor commands, depth error that is fixed per camera. Generic noise large enough to cover the estimator made the policy stop alternating its legs on stairs.'
+          'Policies that work in simulation fail on hardware for hard-to-see reasons: an orientation estimator that lags and drifts with speed, late motor commands, depth error that is fixed per camera. Generic noise large enough to cover the estimator made the policy stop alternating its legs.'
         ]
       },
       {
